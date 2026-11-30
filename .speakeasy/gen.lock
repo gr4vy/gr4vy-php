@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 16ed6937-9038-4c34-a8b6-e4732948f250
 management:
-  docChecksum: d67a20997139a4bff6220400981a58f1
+  docChecksum: 6b52d73c592cd2cff9b9351888af5fe9
   docVersion: 1.0.0
   speakeasyVersion: 1.813.1
   generationVersion: 2.969.4
-  releaseVersion: 1.7.51
-  configChecksum: ad8755e0463ed2c04c57c952b117ee68
+  releaseVersion: 1.7.52
+  configChecksum: 9b89ad02efdee40cc805cba29cd71ad9
   repoURL: https://github.com/gr4vy/gr4vy-php.git
   installationURL: https://github.com/gr4vy/gr4vy-php.git
   published: true
 persistentEdits:
-  generation_id: 8301aebd-1195-4eb7-bab2-3beff30bdbf8
-  pristine_commit_hash: c48f05ee477d55b0984179f152094919c7ed5aeb
-  pristine_tree_hash: 887430287deff7892bd5b754dfe1e5be7855a312
+  generation_id: efd79aba-92fe-4b2c-8f00-ba78733ebcfe
+  pristine_commit_hash: 10f2e0b741b82fd55e0c62c87a9fdd10846346ac
+  pristine_tree_hash: 2831b97ad33988dd835e46f801eb655ca669d0c7
 features:
   php:
     constsAndDefaults: 0.2.2
@@ -4729,8 +4729,8 @@ trackedFiles:
     pristine_git_object: e176bdc6e712633942afda5189209d52723fd2c5
   src/SDKConfiguration.php:
     id: 9d60ab0bec0b
-    last_write_checksum: sha1:2163f29157e9e275bd86f9958bd4f7fcaad33b22
-    pristine_git_object: e9e0fcfc77e03e60d5f18a1db24d53cba9ff6f26
+    last_write_checksum: sha1:b79d715ecee74f3a84f7a166437b3b3bb59f6563
+    pristine_git_object: 4f74a5159b9d4e4b02e33a366da261dbe7f2b1a6
   src/SEPABankPaymentMethodCreate.php:
     id: fe251daedf19
     last_write_checksum: sha1:0822d5d536788d0bf5b1be4fe4a17ee9316eb6a3
@@ -9567,7 +9567,6 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Php SDK Changes:\n* `sdk->transactions->create()`: \n  *  `request.transactionCreate->connectionOptions->dlocalUpi` **Changed** (Breaking ⚠️)\n* `sdk->transactions->update()`: \n  *  `request.transactionUpdate->connectionOptions->dlocalUpi` **Changed** (Breaking ⚠️)\n* `sdk->payment-links->create()`: \n  *  `request.paymentLinkCreate->connectionOptions->dlocalUpi` **Changed** (Breaking ⚠️)\n"
 generatedFiles:
   - .gitattributes
   - USAGE.md
