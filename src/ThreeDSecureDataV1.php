@@ -12,22 +12,6 @@ namespace Gr4vy;
 class ThreeDSecureDataV1
 {
     /**
-     * The cardholder authentication value or AAV.
-     *
-     * @var string $cavv
-     */
-    #[\Speakeasy\Serializer\Annotation\SerializedName('cavv')]
-    public string $cavv;
-
-    /**
-     * The ecommerce indicator for the 3DS transaction.
-     *
-     * @var string $eci
-     */
-    #[\Speakeasy\Serializer\Annotation\SerializedName('eci')]
-    public string $eci;
-
-    /**
      * The version of 3-D Secure that was used.
      *
      * @var string $version
@@ -42,6 +26,22 @@ class ThreeDSecureDataV1
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('directory_response')]
     public string $directoryResponse;
+
+    /**
+     * The cardholder authentication value or AAV.
+     *
+     * @var string $cavv
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('cavv')]
+    public string $cavv;
+
+    /**
+     * The ecommerce indicator for the 3DS transaction.
+     *
+     * @var string $eci
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('eci')]
+    public string $eci;
 
     /**
      *  The response for the 3DS authentication call.
@@ -77,22 +77,22 @@ class ThreeDSecureDataV1
     public ?string $scheme = null;
 
     /**
-     * @param  string  $cavv
-     * @param  string  $eci
      * @param  string  $version
      * @param  string  $directoryResponse
+     * @param  string  $cavv
+     * @param  string  $eci
      * @param  string  $authenticationResponse
      * @param  string  $cavvAlgorithm
      * @param  string  $xid
      * @param  ?string  $scheme
      * @phpstan-pure
      */
-    public function __construct(string $cavv, string $eci, string $version, string $directoryResponse, string $authenticationResponse, string $cavvAlgorithm, string $xid, ?string $scheme = null)
+    public function __construct(string $version, string $directoryResponse, string $cavv, string $eci, string $authenticationResponse, string $cavvAlgorithm, string $xid, ?string $scheme = null)
     {
-        $this->cavv = $cavv;
-        $this->eci = $eci;
         $this->version = $version;
         $this->directoryResponse = $directoryResponse;
+        $this->cavv = $cavv;
+        $this->eci = $eci;
         $this->authenticationResponse = $authenticationResponse;
         $this->cavvAlgorithm = $cavvAlgorithm;
         $this->xid = $xid;

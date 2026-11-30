@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 16ed6937-9038-4c34-a8b6-e4732948f250
 management:
-  docChecksum: bc7b33b325fb8e034f4eb18aecd33ad2
+  docChecksum: 98644579e93807046532cb9b6293707f
   docVersion: 1.0.0
-  speakeasyVersion: 1.812.1
-  generationVersion: 2.968.17
-  releaseVersion: 1.7.49
-  configChecksum: ce0e130ef2213472879d50c64a8a0e2e
+  speakeasyVersion: 1.813.1
+  generationVersion: 2.969.4
+  releaseVersion: 1.7.50
+  configChecksum: 113736cf79327829436e2bd889e96ab0
   repoURL: https://github.com/gr4vy/gr4vy-php.git
   installationURL: https://github.com/gr4vy/gr4vy-php.git
   published: true
 persistentEdits:
-  generation_id: cbc3fe69-7b9b-450f-b64e-8af0755cc1ca
-  pristine_commit_hash: c6eac912e9718f6164b51f44f7058ab34b282bcc
-  pristine_tree_hash: 481940eb70b661dbe8a99110b06a61a0b48fef52
+  generation_id: 96ffc02a-d256-4386-b245-132dc60d4fff
+  pristine_commit_hash: c307c8feb31fc7643d18cbea65246d1f89842ba9
+  pristine_tree_hash: 349b3fafd5b24c91faed41bb2e80fd1e69820277
 features:
   php:
     constsAndDefaults: 0.2.2
@@ -45,8 +45,8 @@ trackedFiles:
     pristine_git_object: c15dc1e08dcc3003a2d25fb2480af1b757558bfa
   composer.json:
     id: 3957b91a0d84
-    last_write_checksum: sha1:8e7f3ce4ed3912dc392988012e07f6f4191e3a61
-    pristine_git_object: ed631a50e27c79dce5cc3cd512b21b31a203b05f
+    last_write_checksum: sha1:49f7abd87f6603426d3b075d38a4b78c66af4fba
+    pristine_git_object: cb330c8cebbc5020e6a5817cb0c7e350ad80b243
   docs/ACHBankPaymentMethodCreate.md:
     id: 5b5ed698372f
     last_write_checksum: sha1:1ac28f223ac7841df7907daaf82d124173fe471d
@@ -2073,12 +2073,12 @@ trackedFiles:
     pristine_git_object: dfae384994382345bd32108a196517482bd461db
   docs/ThreeDSecureDataV1.md:
     id: bb19dbfc95ff
-    last_write_checksum: sha1:ab649633e4cd6bf1a60062770eae02b95073d5c1
-    pristine_git_object: 5fe50ba2aa015d656d2026d1a11d049c98c52323
+    last_write_checksum: sha1:2173c44e31f876d509ec56e0206e5e761f10d294
+    pristine_git_object: 6edfae3d32e1e7933f5b659b2f50cc2668e1421e
   docs/ThreeDSecureDataV2.md:
     id: 1d8b7ecbfd72
-    last_write_checksum: sha1:7477b77caad166ed2f19599155cc924d449becd8
-    pristine_git_object: 5ce3745e2cabdac0bfa4830c6b9d044fce7a9b48
+    last_write_checksum: sha1:607dd46a58775dd9e018490784d0e461ba6dc623
+    pristine_git_object: 75f3c523429642d77d2efe247b07ebfde1141cec
   docs/ThreeDSecureError.md:
     id: fa550aaaa24b
     last_write_checksum: sha1:fdc54790d57ef9c4871d6f0425fc148b0d237153
@@ -4729,8 +4729,8 @@ trackedFiles:
     pristine_git_object: e176bdc6e712633942afda5189209d52723fd2c5
   src/SDKConfiguration.php:
     id: 9d60ab0bec0b
-    last_write_checksum: sha1:6c05c3a876fe5e2a07fc8a064efc7941e96699d6
-    pristine_git_object: e9277f11bd44a03510234754a1bd33fae8d5f5a2
+    last_write_checksum: sha1:a378a6c9053ae1cdd9fca5815c0bfc7c63a5eb9c
+    pristine_git_object: 60b09f05b313981f15e0c40cdfb66d8eb8aa1d8a
   src/SEPABankPaymentMethodCreate.php:
     id: fe251daedf19
     last_write_checksum: sha1:0822d5d536788d0bf5b1be4fe4a17ee9316eb6a3
@@ -4817,12 +4817,12 @@ trackedFiles:
     pristine_git_object: a1abfb8925f1380c40a33cf384053ecf34edbb81
   src/ThreeDSecureDataV1.php:
     id: d6cb84400756
-    last_write_checksum: sha1:ea06dc4132bed8cda3159966d272f23f9adf6a33
-    pristine_git_object: 16817c6404b25e0ed671f63d8057bbeb4d8c0a42
+    last_write_checksum: sha1:fd45495b32e48a603e2700276d6c1fcbcbf7f042
+    pristine_git_object: be85340023069138c0182d0feff2edc8e26ef1c6
   src/ThreeDSecureDataV2.php:
     id: f217e0b3df12
-    last_write_checksum: sha1:2d31bf05c1392003b7ca2ec198765254fbc641ac
-    pristine_git_object: 89226fdd770614bf34767b3da17a4797ba3d50c1
+    last_write_checksum: sha1:234d03780771893d7e9a5431c11b98cc800c64a2
+    pristine_git_object: 0aea73fe2632a8f973bd0082e0088e743c82f268
   src/ThreeDSecureError.php:
     id: 24a8a4d86f09
     last_write_checksum: sha1:4c54314f5fd12206daedc8b629c75682766029f2
@@ -9567,7 +9567,7 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Php SDK Changes:\n* `sdk->transactions->create()`: \n  *  `request.transactionCreate->connectionOptions` **Changed**\n* `sdk->transactions->update()`: \n  *  `request.transactionUpdate->connectionOptions` **Changed**\n* `sdk->payment-links->create()`: \n  *  `request.paymentLinkCreate->connectionOptions` **Changed**\n"
+releaseNotes: "## Php SDK Changes:\n* `sdk->transactions->create()`: \n  *  `request.transactionCreate->threeDSecureData->union(ThreeDSecureDataV2)` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - USAGE.md
