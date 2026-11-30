@@ -12,7 +12,7 @@ namespace Gr4vy;
 class DlocalPIXSubscriptionAmountOptions
 {
     /**
-     * Indicates the amount type unit for the subscription. Allowed values are: `FIXED`, `VARIABLE`.
+     * Indicates the amount type for the subscription. Allowed values are: `FIXED`, `VARIABLE`.
      *
      * @var string $type
      */
@@ -28,7 +28,7 @@ class DlocalPIXSubscriptionAmountOptions
     public ?string $minValue;
 
     /**
-     * Fixed subscription amount in local currency. Required only for fixed amount subscriptions depending on the payment method.
+     * Fixed subscription amount in local currency. Required only for fixed amount subscriptions.
      *
      * @var ?string $value
      */

@@ -12,21 +12,21 @@ namespace Gr4vy;
 class DlocalUPIOptions
 {
     /**
-     * Passes `wallet` data to the dLocal API for those connectors that need it.
+     * Passes `subscription` data to the dLocal API when enrolling a UPI recurring mandate. Required to tokenize a recurring payment.
      *
-     * @var ?\Gr4vy\DlocalUPIWalletOptions $wallet
+     * @var ?\Gr4vy\DlocalUPISubscriptionOptions $subscription
      */
-    #[\Speakeasy\Serializer\Annotation\SerializedName('wallet')]
-    #[\Speakeasy\Serializer\Annotation\Type('\Gr4vy\DlocalUPIWalletOptions|null')]
+    #[\Speakeasy\Serializer\Annotation\SerializedName('subscription')]
+    #[\Speakeasy\Serializer\Annotation\Type('\Gr4vy\DlocalUPISubscriptionOptions|null')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public ?DlocalUPIWalletOptions $wallet = null;
+    public ?DlocalUPISubscriptionOptions $subscription = null;
 
     /**
-     * @param  ?\Gr4vy\DlocalUPIWalletOptions  $wallet
+     * @param  ?\Gr4vy\DlocalUPISubscriptionOptions  $subscription
      * @phpstan-pure
      */
-    public function __construct(?DlocalUPIWalletOptions $wallet = null)
+    public function __construct(?DlocalUPISubscriptionOptions $subscription = null)
     {
-        $this->wallet = $wallet;
+        $this->subscription = $subscription;
     }
 }

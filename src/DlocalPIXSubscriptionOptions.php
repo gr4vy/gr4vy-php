@@ -20,6 +20,24 @@ class DlocalPIXSubscriptionOptions
     public string $frequency;
 
     /**
+     * Defines subscription start date. Must be provided in ISO 8601 format (`YYYY-MM-DD`). If not specified, the default is the current date.
+     *
+     * @var ?string $startDate
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('start_date')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $startDate = null;
+
+    /**
+     * Defines subscription expiration date. Must be provided in ISO 8601 format (`YYYY-MM-DD`). If not provided, the subscription will not expire.
+     *
+     * @var ?string $endDate
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('end_date')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $endDate = null;
+
+    /**
      * Passes `subscription.amount` to the dLocal API for those connectors that need it.
      *
      * @var ?\Gr4vy\DlocalPIXSubscriptionAmountOptions $amount
@@ -30,35 +48,17 @@ class DlocalPIXSubscriptionOptions
     public ?DlocalPIXSubscriptionAmountOptions $amount = null;
 
     /**
-     * Defines subscription start date. Must be provided in ISO 8601 format `(YYYY-MM-DD`). If not specified, The default is the current date.
-     *
-     * @var ?string $startDate
-     */
-    #[\Speakeasy\Serializer\Annotation\SerializedName('start_date')]
-    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public ?string $startDate = null;
-
-    /**
-     * Defines subscription expiration date. Must be provided in ISO 8601 format `(YYYY-MM-DD`). If not provided, the subscription will not expire.
-     *
-     * @var ?string $endDate
-     */
-    #[\Speakeasy\Serializer\Annotation\SerializedName('end_date')]
-    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
-    public ?string $endDate = null;
-
-    /**
      * @param  string  $frequency
-     * @param  ?\Gr4vy\DlocalPIXSubscriptionAmountOptions  $amount
      * @param  ?string  $startDate
      * @param  ?string  $endDate
+     * @param  ?\Gr4vy\DlocalPIXSubscriptionAmountOptions  $amount
      * @phpstan-pure
      */
-    public function __construct(string $frequency, ?DlocalPIXSubscriptionAmountOptions $amount = null, ?string $startDate = null, ?string $endDate = null)
+    public function __construct(string $frequency, ?string $startDate = null, ?string $endDate = null, ?DlocalPIXSubscriptionAmountOptions $amount = null)
     {
         $this->frequency = $frequency;
-        $this->amount = $amount;
         $this->startDate = $startDate;
         $this->endDate = $endDate;
+        $this->amount = $amount;
     }
 }
