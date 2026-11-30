@@ -12,22 +12,6 @@ namespace Gr4vy;
 class ThreeDSecureDataV2
 {
     /**
-     * The cardholder authentication value or AAV.
-     *
-     * @var string $cavv
-     */
-    #[\Speakeasy\Serializer\Annotation\SerializedName('cavv')]
-    public string $cavv;
-
-    /**
-     * The ecommerce indicator for the 3DS transaction.
-     *
-     * @var string $eci
-     */
-    #[\Speakeasy\Serializer\Annotation\SerializedName('eci')]
-    public string $eci;
-
-    /**
      * The version of 3-D Secure that was used.
      *
      * @var string $version
@@ -44,14 +28,6 @@ class ThreeDSecureDataV2
     public string $directoryResponse;
 
     /**
-     * The transaction identifier.
-     *
-     * @var string $directoryTransactionId
-     */
-    #[\Speakeasy\Serializer\Annotation\SerializedName('directory_transaction_id')]
-    public string $directoryTransactionId;
-
-    /**
      * The scheme/brand of the card that is used for 3-D Secure.
      *
      * @var ?string $scheme
@@ -59,6 +35,24 @@ class ThreeDSecureDataV2
     #[\Speakeasy\Serializer\Annotation\SerializedName('scheme')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $scheme = null;
+
+    /**
+     * The cardholder authentication value or AAV. May be null or omitted when `directory_response` is `I`.
+     *
+     * @var ?string $cavv
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('cavv')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $cavv = null;
+
+    /**
+     * The ecommerce indicator for the 3DS transaction. May be null or omitted when `directory_response` is `I`.
+     *
+     * @var ?string $eci
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('eci')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $eci = null;
 
     /**
      * The transaction status after a the 3DS challenge. This will be null in case of a frictionless 3DS flow.
@@ -70,23 +64,32 @@ class ThreeDSecureDataV2
     public ?string $authenticationResponse = null;
 
     /**
-     * @param  string  $cavv
-     * @param  string  $eci
+     * The transaction identifier. May be null or omitted when `directory_response` is `I`.
+     *
+     * @var ?string $directoryTransactionId
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('directory_transaction_id')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?string $directoryTransactionId = null;
+
+    /**
      * @param  string  $version
      * @param  string  $directoryResponse
-     * @param  string  $directoryTransactionId
      * @param  ?string  $scheme
+     * @param  ?string  $cavv
+     * @param  ?string  $eci
      * @param  ?string  $authenticationResponse
+     * @param  ?string  $directoryTransactionId
      * @phpstan-pure
      */
-    public function __construct(string $cavv, string $eci, string $version, string $directoryResponse, string $directoryTransactionId, ?string $scheme = null, ?string $authenticationResponse = null)
+    public function __construct(string $version, string $directoryResponse, ?string $scheme = null, ?string $cavv = null, ?string $eci = null, ?string $authenticationResponse = null, ?string $directoryTransactionId = null)
     {
-        $this->cavv = $cavv;
-        $this->eci = $eci;
         $this->version = $version;
         $this->directoryResponse = $directoryResponse;
-        $this->directoryTransactionId = $directoryTransactionId;
         $this->scheme = $scheme;
+        $this->cavv = $cavv;
+        $this->eci = $eci;
         $this->authenticationResponse = $authenticationResponse;
+        $this->directoryTransactionId = $directoryTransactionId;
     }
 }
