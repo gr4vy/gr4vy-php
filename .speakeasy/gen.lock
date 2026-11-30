@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 16ed6937-9038-4c34-a8b6-e4732948f250
 management:
-  docChecksum: 98644579e93807046532cb9b6293707f
+  docChecksum: d67a20997139a4bff6220400981a58f1
   docVersion: 1.0.0
   speakeasyVersion: 1.813.1
   generationVersion: 2.969.4
-  releaseVersion: 1.7.50
-  configChecksum: 113736cf79327829436e2bd889e96ab0
+  releaseVersion: 1.7.51
+  configChecksum: ad8755e0463ed2c04c57c952b117ee68
   repoURL: https://github.com/gr4vy/gr4vy-php.git
   installationURL: https://github.com/gr4vy/gr4vy-php.git
   published: true
 persistentEdits:
-  generation_id: 96ffc02a-d256-4386-b245-132dc60d4fff
-  pristine_commit_hash: c307c8feb31fc7643d18cbea65246d1f89842ba9
-  pristine_tree_hash: 349b3fafd5b24c91faed41bb2e80fd1e69820277
+  generation_id: 8301aebd-1195-4eb7-bab2-3beff30bdbf8
+  pristine_commit_hash: c48f05ee477d55b0984179f152094919c7ed5aeb
+  pristine_tree_hash: 887430287deff7892bd5b754dfe1e5be7855a312
 features:
   php:
     constsAndDefaults: 0.2.2
@@ -741,24 +741,24 @@ trackedFiles:
     pristine_git_object: 9871b638e20a6db49409cd3f13614a3c2d06efc8
   docs/DlocalPIXSubscriptionAmountOptions.md:
     id: 36f938201593
-    last_write_checksum: sha1:765404c8045aa25443bf96cc4fe1573c9d8fcd46
-    pristine_git_object: 16e032f555ac89976fb667a7aa95139676cf862c
+    last_write_checksum: sha1:16a66e25bb1cbbc44c1c5c236bc5ddc0c4c086db
+    pristine_git_object: 66539d37401bff496095502a2f3514229eaa8493
   docs/DlocalPIXSubscriptionOptions.md:
     id: 8117c99f4d5c
-    last_write_checksum: sha1:24de35e9933eca6b22a334fe12711f698bae3bcd
-    pristine_git_object: e1e2d10741bca9dc21f3a08190e23d18f9eef846
+    last_write_checksum: sha1:4c885a5dbff38fe5c25e35f0accb182d4e6387fb
+    pristine_git_object: 06b37e6bb9a9836894c225b4b2b204988fff5cd1
   docs/DlocalUPIOptions.md:
     id: 21b11a1aae62
-    last_write_checksum: sha1:30370819695ae33349ba1902baeb274b8b8ddf20
-    pristine_git_object: 7705b57e9e7c36fb42cb76c8166b5ea3ae7a3a22
-  docs/DlocalUPIRecurringInfoOptions.md:
-    id: 1265d6f02e4b
-    last_write_checksum: sha1:ac88e2f5c1eb47dc9b105c155c8c1f042aa2d9d9
-    pristine_git_object: 9bd5b91c8d813368551eb3a34ba6332378f7aa40
-  docs/DlocalUPIWalletOptions.md:
-    id: 9627047ba601
-    last_write_checksum: sha1:1cc8acb047a549084538b4bcf6f301f212b7a505
-    pristine_git_object: f508bc6109041b4b036d2a68fb525bcf5f04df18
+    last_write_checksum: sha1:eb7fb44f6ce275cbdcf808239bec456a74cd7560
+    pristine_git_object: 70dac225a8b1469a4a8d319eeb2e89df7184bbe6
+  docs/DlocalUPISubscriptionAmountOptions.md:
+    id: 0b2e6b698ecb
+    last_write_checksum: sha1:28ab81e547a8f8ec5364c541d1cc0b61eca76507
+    pristine_git_object: 2ee3b0b8c25035a993724a89e8df5b8d1c9badc7
+  docs/DlocalUPISubscriptionOptions.md:
+    id: e9dc2b1c4dd7
+    last_write_checksum: sha1:a1fa99f96b88ab3736b34ff96d5336790356b86c
+    pristine_git_object: a6bbf988a593b9ec5e0db8de885fb9be30338e96
   docs/DlocalWalletOptions.md:
     id: 3a1f6b8d08c5
     last_write_checksum: sha1:79064b82a65a6fae2532b043680965d1b35b6b5f
@@ -3325,24 +3325,24 @@ trackedFiles:
     pristine_git_object: 2d079ffa174fb21183b9654b3b74999f6beb230b
   src/DlocalPIXSubscriptionAmountOptions.php:
     id: c7e7e974b3fb
-    last_write_checksum: sha1:0d61e7414d69e1aed07b4cca1b241513c582193e
-    pristine_git_object: c079869b13ee839d034dd5a03e78bebde0676bad
+    last_write_checksum: sha1:8532e657ab9f11cddfb042591bc958ccc9efa94f
+    pristine_git_object: 87074b983a57a046f802d0265db5bd4c173aa756
   src/DlocalPIXSubscriptionOptions.php:
     id: f45db12eafa1
-    last_write_checksum: sha1:8f961fb7844bb606a35cc75f78fdd484164ca0ee
-    pristine_git_object: 04cc799b49ac1c6045abc0c075fd2b600d846b47
+    last_write_checksum: sha1:9b5ea95bd742c1e5a10ec041560d292b9d8216bb
+    pristine_git_object: 0c88ad230d560c6c3f58782bca7747c488b4ae5f
   src/DlocalUPIOptions.php:
     id: 8053a596e063
-    last_write_checksum: sha1:aa872c6873ff768beec2ae5e560776e625a4b785
-    pristine_git_object: faf92e454bd48edfc8da4f64191129abaac7f7e1
-  src/DlocalUPIRecurringInfoOptions.php:
-    id: 27759cca06f9
-    last_write_checksum: sha1:895908a52a6e9d45256fa3ac28e7318dcb1f4550
-    pristine_git_object: a0c4fa450ff55bcb7f7db59829b2a69fe7f688f1
-  src/DlocalUPIWalletOptions.php:
-    id: 1cdb21734551
-    last_write_checksum: sha1:7fdbc754a4a83420594d9806a33119c2236e5f9f
-    pristine_git_object: 891eb6d3ac03a256f7de39d8903487c0714f2647
+    last_write_checksum: sha1:b3dbe715a9343cdbcdd77aaff2a905494154a81b
+    pristine_git_object: 93817b64e106942321f78371730ba87405a7f141
+  src/DlocalUPISubscriptionAmountOptions.php:
+    id: 1d626938231a
+    last_write_checksum: sha1:5dc661c102794cbed62277f404d47466ebcbcb66
+    pristine_git_object: a05a8ec51b72833ca883788353a439e07d15460d
+  src/DlocalUPISubscriptionOptions.php:
+    id: 40290e635de4
+    last_write_checksum: sha1:c0cf2176f629ff9ae6960ca4fabbb55985359e65
+    pristine_git_object: f74fe543cc007913147072460b773b78d7f44b67
   src/DlocalWalletOptions.php:
     id: 00f9c8312f35
     last_write_checksum: sha1:dd91c46fd778fe7623fee16e4e383bd22b0b3635
@@ -4729,8 +4729,8 @@ trackedFiles:
     pristine_git_object: e176bdc6e712633942afda5189209d52723fd2c5
   src/SDKConfiguration.php:
     id: 9d60ab0bec0b
-    last_write_checksum: sha1:a378a6c9053ae1cdd9fca5815c0bfc7c63a5eb9c
-    pristine_git_object: 60b09f05b313981f15e0c40cdfb66d8eb8aa1d8a
+    last_write_checksum: sha1:2163f29157e9e275bd86f9958bd4f7fcaad33b22
+    pristine_git_object: e9e0fcfc77e03e60d5f18a1db24d53cba9ff6f26
   src/SEPABankPaymentMethodCreate.php:
     id: fe251daedf19
     last_write_checksum: sha1:0822d5d536788d0bf5b1be4fe4a17ee9316eb6a3
@@ -9567,7 +9567,7 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Php SDK Changes:\n* `sdk->transactions->create()`: \n  *  `request.transactionCreate->threeDSecureData->union(ThreeDSecureDataV2)` **Changed**\n"
+releaseNotes: "## Php SDK Changes:\n* `sdk->transactions->create()`: \n  *  `request.transactionCreate->connectionOptions->dlocalUpi` **Changed** (Breaking ⚠️)\n* `sdk->transactions->update()`: \n  *  `request.transactionUpdate->connectionOptions->dlocalUpi` **Changed** (Breaking ⚠️)\n* `sdk->payment-links->create()`: \n  *  `request.paymentLinkCreate->connectionOptions->dlocalUpi` **Changed** (Breaking ⚠️)\n"
 generatedFiles:
   - .gitattributes
   - USAGE.md
