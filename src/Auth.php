@@ -87,6 +87,7 @@ class JWTScope
     const PAYMENT_METHOD_DEFINITIONS_WRITE = 'payment-method-definitions.write';
     const PAYMENT_METHODS_READ = 'payment-methods.read';
     const PAYMENT_METHODS_WRITE = 'payment-methods.write';
+    const PAYMENT_METHODS_DETOKENIZATION_READ = 'payment-methods.detokenization.read';
     const PAYMENT_OPTIONS_READ = 'payment-options.read';
     const PAYMENT_OPTIONS_WRITE = 'payment-options.write';
     const PAYMENT_SERVICE_DEFINITIONS_READ = 'payment-service-definitions.read';
