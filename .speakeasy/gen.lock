@@ -5,15 +5,15 @@ management:
   docVersion: 1.0.0
   speakeasyVersion: 1.813.1
   generationVersion: 2.969.4
-  releaseVersion: 1.7.52
-  configChecksum: 9b89ad02efdee40cc805cba29cd71ad9
+  releaseVersion: 1.7.53
+  configChecksum: bc66dccb691bc4e4bf99adb60eaf7a6a
   repoURL: https://github.com/gr4vy/gr4vy-php.git
   installationURL: https://github.com/gr4vy/gr4vy-php.git
   published: true
 persistentEdits:
-  generation_id: efd79aba-92fe-4b2c-8f00-ba78733ebcfe
-  pristine_commit_hash: 10f2e0b741b82fd55e0c62c87a9fdd10846346ac
-  pristine_tree_hash: 2831b97ad33988dd835e46f801eb655ca669d0c7
+  generation_id: 0aa5bef7-839b-4ce5-83c7-578d98ebbf57
+  pristine_commit_hash: 8e37004fef57180c52f95c19e89b609d11e7fc56
+  pristine_tree_hash: 380e63c4f2f0a271d91ee08344680426c6562027
 features:
   php:
     constsAndDefaults: 0.2.2
@@ -4729,8 +4729,8 @@ trackedFiles:
     pristine_git_object: e176bdc6e712633942afda5189209d52723fd2c5
   src/SDKConfiguration.php:
     id: 9d60ab0bec0b
-    last_write_checksum: sha1:b79d715ecee74f3a84f7a166437b3b3bb59f6563
-    pristine_git_object: 4f74a5159b9d4e4b02e33a366da261dbe7f2b1a6
+    last_write_checksum: sha1:912e544d703b3d115e5aae3bea15a8fc0b5f206f
+    pristine_git_object: 1d51e42ede48194c6657798b4a2e494d6c58e159
   src/SEPABankPaymentMethodCreate.php:
     id: fe251daedf19
     last_write_checksum: sha1:0822d5d536788d0bf5b1be4fe4a17ee9316eb6a3

@@ -31,7 +31,7 @@ generation:
     generateNewTests: false
     skipResponseBodyAssertions: false
 php:
-  version: 1.7.52
+  version: 1.7.53
   additionalDependencies:
     autoload: {}
     autoload-dev:
