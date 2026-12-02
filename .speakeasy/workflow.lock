@@ -14,7 +14,7 @@ targets:
         sourceRevisionDigest: sha256:74f2d0bff587f7d43501468a65c4d24dee5bddc9063c01c874e313cb1c2c57f3
         sourceBlobDigest: sha256:870e3630139b52978c9f01712d40a25840145b72be6400bf7989269a1df1416c
         codeSamplesNamespace: openapi-php-code-samples
-        codeSamplesRevisionDigest: sha256:c29f90b025a5b38ca71fd3ab669aead4041450560264e16de76f9a8a0b4c9fc2
+        codeSamplesRevisionDigest: sha256:c4dc33b729771d54514429308e34151aa8ffa9fb43d0330c1c5ea03d2b5c019d
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
