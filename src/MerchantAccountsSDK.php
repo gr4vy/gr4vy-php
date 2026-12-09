@@ -19,6 +19,8 @@ class MerchantAccountsSDK
     private SDKConfiguration $sdkConfiguration;
     public ThreeDsConfiguration $threeDsConfiguration;
 
+    public NetworkTokenEnrollments $networkTokenEnrollments;
+
     /**
      * @param  SDKConfiguration  $sdkConfig
      */
@@ -26,6 +28,7 @@ class MerchantAccountsSDK
     {
         $this->sdkConfiguration = $sdkConfig;
         $this->threeDsConfiguration = new ThreeDsConfiguration($this->sdkConfiguration);
+        $this->networkTokenEnrollments = new NetworkTokenEnrollments($this->sdkConfiguration);
     }
     /**
      * @param  string  $baseUrl

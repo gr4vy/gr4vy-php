@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 16ed6937-9038-4c34-a8b6-e4732948f250
 management:
-  docChecksum: 6b52d73c592cd2cff9b9351888af5fe9
+  docChecksum: eeae447e4a99b49cfdb89afb0431e265
   docVersion: 1.0.0
-  speakeasyVersion: 1.813.1
-  generationVersion: 2.969.4
-  releaseVersion: 1.7.53
-  configChecksum: bc66dccb691bc4e4bf99adb60eaf7a6a
+  speakeasyVersion: 1.814.1
+  generationVersion: 2.970.0
+  releaseVersion: 1.7.54
+  configChecksum: ac01985b7a33736a9a26040a6b4e5acf
   repoURL: https://github.com/gr4vy/gr4vy-php.git
   installationURL: https://github.com/gr4vy/gr4vy-php.git
   published: true
 persistentEdits:
-  generation_id: 0aa5bef7-839b-4ce5-83c7-578d98ebbf57
-  pristine_commit_hash: 8e37004fef57180c52f95c19e89b609d11e7fc56
-  pristine_tree_hash: 380e63c4f2f0a271d91ee08344680426c6562027
+  generation_id: 3f24e634-260a-4090-8538-b48fca96452a
+  pristine_commit_hash: e5f9c6323b0a599a3ff29cdd076409c01287ddc5
+  pristine_tree_hash: 89290797ee61a6365b87216d28cdb1a80452c573
 features:
   php:
     constsAndDefaults: 0.2.2
@@ -45,8 +45,8 @@ trackedFiles:
     pristine_git_object: c15dc1e08dcc3003a2d25fb2480af1b757558bfa
   composer.json:
     id: 3957b91a0d84
-    last_write_checksum: sha1:49f7abd87f6603426d3b075d38a4b78c66af4fba
-    pristine_git_object: cb330c8cebbc5020e6a5817cb0c7e350ad80b243
+    last_write_checksum: sha1:1e5a4eed5b48a58aa7fe4fc0529bbbcbdd702a74
+    pristine_git_object: 77b7af2b92e658ae514776f033612c64c390f360
   docs/ACHBankPaymentMethodCreate.md:
     id: 5b5ed698372f
     last_write_checksum: sha1:1ac28f223ac7841df7907daaf82d124173fe471d
@@ -947,6 +947,14 @@ trackedFiles:
     id: 004acf6c6181
     last_write_checksum: sha1:3cc256959c6327afa56960b270fd8125ea7b5ccd
     pristine_git_object: ff7803319b6671743c394c78b2dfb48a481484e4
+  docs/GetNetworkTokenEnrollmentRequest.md:
+    id: d3bf03df9193
+    last_write_checksum: sha1:bb9002096be96dcb3211b4028896fd2590d1ccc5
+    pristine_git_object: 8d03294978c38ad149a6cc8cccba3447271cd01c
+  docs/GetNetworkTokenEnrollmentResponse.md:
+    id: a9b67f009a9c
+    last_write_checksum: sha1:22a98bfd66dc4a7001213b488b4bb0100d9c81f6
+    pristine_git_object: 94a40787e8fc2dcb36520928e69262500e63eadb
   docs/GetPaymentLinkRequest.md:
     id: 58d9fb10e610
     last_write_checksum: sha1:7c49ac25b7ea9a0726d6e82d52331081040e5b39
@@ -1523,6 +1531,14 @@ trackedFiles:
     id: 3ef08ac54290
     last_write_checksum: sha1:76a9beb35af7853a32e8857cfeefde01061cd47c
     pristine_git_object: 6f17cbd08e197d725448aa867c64a69eded579c0
+  docs/NetworkTokenEnrollment.md:
+    id: 582900f812c9
+    last_write_checksum: sha1:4cc1e69fc8be395235480f3e5464294195ccd186
+    pristine_git_object: 912cf584636a8e8f1ac7c9f8a8c32759f0742a18
+  docs/NetworkTokenEnrollmentCreator.md:
+    id: 602554a053f1
+    last_write_checksum: sha1:ba89abab2a5867f657870e015964ee778d133fba
+    pristine_git_object: e7a68968bdc1493125c58b15e410e1a3c0c3e17b
   docs/NetworkTokenPaymentMethodCreate.md:
     id: dee178930adc
     last_write_checksum: sha1:91467bed6e1240f6cac866e2e42eaf056a4022dc
@@ -2483,6 +2499,10 @@ trackedFiles:
     id: 39108cecfab1
     last_write_checksum: sha1:5b3946f05b73f5cadcc0b68014782565159aff16
     pristine_git_object: 6c1fb424894437ea73c47c0cc0ca12bffdcbe8f2
+  docs/sdks/networktokenenrollments/README.md:
+    id: 69f0edd0c74c
+    last_write_checksum: sha1:169145c3f3705155ab542b65c30a4ae5536ed1f3
+    pristine_git_object: 28162c84aa1dcfe86464e3ef0dec84478c20e678
   docs/sdks/networktokenscryptogram/README.md:
     id: 7aef02dc3c54
     last_write_checksum: sha1:ca5ed92e659efe5760904e27f73d9f37f421489f
@@ -3595,6 +3615,14 @@ trackedFiles:
     id: 430457b199fd
     last_write_checksum: sha1:1e096e861314aee08db4a32418834d7ddb3bbcda
     pristine_git_object: 2e7933a598debe4b28f8f0bb757f8b205393e3b7
+  src/GetNetworkTokenEnrollmentRequest.php:
+    id: f7ed31ac1f60
+    last_write_checksum: sha1:f36443ee850d2c259e9316b5611c384c56fe27ea
+    pristine_git_object: 75b7c1f49e098127760b413d99ef301ce724c822
+  src/GetNetworkTokenEnrollmentResponse.php:
+    id: a2fec2e75822
+    last_write_checksum: sha1:6f27381632acc3a3d871bbff2a663eeb8b218681
+    pristine_git_object: 0c2478e661569131917add38ef8562dd7b6d73c4
   src/GetPaymentLinkRequest.php:
     id: a04d382b8ef1
     last_write_checksum: sha1:c29479c02a92df3f6f29f382f3d37dfc27d2fcaa
@@ -4205,8 +4233,8 @@ trackedFiles:
     pristine_git_object: 21dd6069f23ca41b7b42bedec611582afdd11405
   src/MerchantAccountsSDK.php:
     id: 45c9de30fc49
-    last_write_checksum: sha1:e4123993628ae5464759e0bf9f790cddf3e676da
-    pristine_git_object: 4f314af30b67f97b7e0ef55129d2259a50e7b476
+    last_write_checksum: sha1:1072291c54236985e205908da2ed401d7a56ebd8
+    pristine_git_object: 0cd3a33054cbcec6b1bafa99968b77c86e3b8ca6
   src/MerchantProfileScheme.php:
     id: 668aed39c799
     last_write_checksum: sha1:3de8cfa445242aabb497f1c42e4a5f0691bcd3bf
@@ -4235,6 +4263,18 @@ trackedFiles:
     id: 8c5453fc0062
     last_write_checksum: sha1:646982526028a6d2d5f4ca04841accc5e1dc3e22
     pristine_git_object: 694ca620b595429f06be5a38ab1803f52c4ae8b0
+  src/NetworkTokenEnrollment.php:
+    id: 6f508f233654
+    last_write_checksum: sha1:aa0a1b829c984914dabf536984f5c9250284717b
+    pristine_git_object: 3897adffb60b213135a16b25034e4661230e909a
+  src/NetworkTokenEnrollmentCreator.php:
+    id: 773dbb333345
+    last_write_checksum: sha1:5e5e0f26c2a1bf4019e1116bb7d43eb16e5c4bae
+    pristine_git_object: 2614f90d1af5bd6d00b41c788c3416f6845b7c0a
+  src/NetworkTokenEnrollments.php:
+    id: de4663174933
+    last_write_checksum: sha1:1906db4793b4974e503fa234ebcb4a5da50fee88
+    pristine_git_object: 41540c4af59355b338c84a947f0f59c82953deb6
   src/NetworkTokenPaymentMethodCreate.php:
     id: 3eb53627c7d7
     last_write_checksum: sha1:b65bfd194182e252cfd31ef73489f4c2fd9f2ae2
@@ -4729,8 +4769,8 @@ trackedFiles:
     pristine_git_object: e176bdc6e712633942afda5189209d52723fd2c5
   src/SDKConfiguration.php:
     id: 9d60ab0bec0b
-    last_write_checksum: sha1:912e544d703b3d115e5aae3bea15a8fc0b5f206f
-    pristine_git_object: 1d51e42ede48194c6657798b4a2e494d6c58e159
+    last_write_checksum: sha1:524abb2dd86add2a450eaeb7f7e1960076635013
+    pristine_git_object: 19f64dce43ef3ff3174c657e64b090af6c25c3dd
   src/SEPABankPaymentMethodCreate.php:
     id: fe251daedf19
     last_write_checksum: sha1:0822d5d536788d0bf5b1be4fe4a17ee9316eb6a3
@@ -9565,8 +9605,44 @@ examples:
           application/json: {"type": "error", "code": "bad_gateway", "status": 502, "message": "Request could not be processed"}
         "504":
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
+  get_network_token_enrollment:
+    speakeasy-default-get-network-token-enrollment:
+      parameters:
+        path:
+          merchant_account_id: "merchant-12345"
+          network_token_enrollment_id: "b0a3c3f2-6a8e-4d2e-9a43-1f6f3b1c2d10"
+      responses:
+        "200":
+          application/json: {"type": "network-token-enrollment", "id": "b0a3c3f2-6a8e-4d2e-9a43-1f6f3b1c2d10", "merchant_account_id": "merchant-12345", "scheme": "<value>", "status": "<value>", "app_id": "89e15184-ec62-4c54-9921-5c4817c17487", "accept_existing_registration": false, "created_at": "2013-07-16T19:23:00.000+00:00", "updated_at": "2013-07-16T19:23:00.000+00:00"}
+        "400":
+          application/json: {"type": "error", "code": "bad_request", "status": 400, "message": "Request failed validation"}
+        "401":
+          application/json: {"type": "error", "code": "unauthorized", "status": 401, "message": "No valid API authentication found"}
+        "403":
+          application/json: {"type": "error", "code": "forbidden", "status": 403, "message": "Request failed validation"}
+        "404":
+          application/json: {"type": "error", "code": "not_found", "status": 404, "message": "The resource could not be found"}
+        "405":
+          application/json: {"type": "error", "code": "method_not_allowed", "status": 405, "message": "Method Not Allowed"}
+        "409":
+          application/json: {"type": "error", "code": "duplicate_record", "status": 409, "message": "Request failed validation"}
+        "422":
+          application/json: {}
+        "425":
+          application/json: {"type": "error", "code": "too_early", "status": 425, "message": "Request failed validation"}
+        "429":
+          application/json: {"type": "error", "code": "too_many_requests", "status": 429, "message": "Request failed validation"}
+        "500":
+          application/json: {"type": "error", "code": "server_error", "status": 500, "message": "Request could not be processed"}
+        "502":
+          application/json: {"type": "error", "code": "bad_gateway", "status": 502, "message": "Request could not be processed"}
+        "504":
+          application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: |
+  ## Php SDK Changes:
+  * `sdk->merchant-accounts->networkTokenEnrollments->get()`: **Added**
 generatedFiles:
   - .gitattributes
   - USAGE.md
