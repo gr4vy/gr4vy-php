@@ -2619,3 +2619,13 @@ Based on:
 - [php v1.7.53] .
 ### Releases
 - [Composer v1.7.53] https://packagist.org/packages/gr4vy/gr4vy-php#v1.7.53 - .
+
+## 2026-12-09 16:39:27
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.1 (2.970.0) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [php v1.7.54] .
+### Releases
+- [Composer v1.7.54] https://packagist.org/packages/gr4vy/gr4vy-php#v1.7.54 - .
