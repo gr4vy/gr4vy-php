@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 16ed6937-9038-4c34-a8b6-e4732948f250
 management:
-  docChecksum: 1c887450bc11e0d09a4f512ec9789a8f
+  docChecksum: 5f059c17ad2743c1424b77ee8d82529b
   docVersion: 1.0.0
   speakeasyVersion: 1.814.2
   generationVersion: 2.970.2
-  releaseVersion: 1.7.56
-  configChecksum: a02b6a910c5781b8ea749e96877125e7
+  releaseVersion: 1.7.57
+  configChecksum: d76d79df04308ac7c4024b3504fd49a3
   repoURL: https://github.com/gr4vy/gr4vy-php.git
   installationURL: https://github.com/gr4vy/gr4vy-php.git
   published: true
 persistentEdits:
-  generation_id: b0c3488f-460d-4296-aaf1-92857203a130
-  pristine_commit_hash: 2d8daa4285dcc433990a32303794feafa7e20d58
-  pristine_tree_hash: 9cb4f022f49660bfd9325f9fa5dc5d000690e032
+  generation_id: 12009b09-0b37-4f38-ada0-b3b59392962f
+  pristine_commit_hash: 9df34b792e7e9abaedff45036432cb9a2b696e97
+  pristine_tree_hash: f8a937c7141449e36ea3dff9ce7beaa2c1030764
 features:
   php:
     constsAndDefaults: 0.2.2
@@ -45,8 +45,8 @@ trackedFiles:
     pristine_git_object: c15dc1e08dcc3003a2d25fb2480af1b757558bfa
   composer.json:
     id: 3957b91a0d84
-    last_write_checksum: sha1:8e7f3ce4ed3912dc392988012e07f6f4191e3a61
-    pristine_git_object: ed631a50e27c79dce5cc3cd512b21b31a203b05f
+    last_write_checksum: sha1:49f7abd87f6603426d3b075d38a4b78c66af4fba
+    pristine_git_object: cb330c8cebbc5020e6a5817cb0c7e350ad80b243
   docs/ACHBankPaymentMethodCreate.md:
     id: 5b5ed698372f
     last_write_checksum: sha1:1ac28f223ac7841df7907daaf82d124173fe471d
@@ -4793,8 +4793,8 @@ trackedFiles:
     pristine_git_object: e176bdc6e712633942afda5189209d52723fd2c5
   src/SDKConfiguration.php:
     id: 9d60ab0bec0b
-    last_write_checksum: sha1:ff9aeb626aeb10f52635cf8557c52ae97245fb03
-    pristine_git_object: 311f331616cd122718f1907559fc16afa43f4083
+    last_write_checksum: sha1:7a9cb337f3d865d28a1d482517276396f11ff8ed
+    pristine_git_object: 2a116be1c3f9b1e802f12a88ce1c23ec190d255c
   src/SEPABankPaymentMethodCreate.php:
     id: fe251daedf19
     last_write_checksum: sha1:0822d5d536788d0bf5b1be4fe4a17ee9316eb6a3
