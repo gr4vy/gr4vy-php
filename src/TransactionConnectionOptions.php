@@ -242,6 +242,36 @@ class TransactionConnectionOptions
     public ?ChaseOptions $chaseorbitalCard = null;
 
     /**
+     * Custom options to be passed to the `custom-custom_push` connector.
+     *
+     * @var ?array<string, mixed> $customCustomPush
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('custom-custom_push')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $customCustomPush = null;
+
+    /**
+     * Custom options to be passed to the `custom-custom_redirect` connector.
+     *
+     * @var ?array<string, mixed> $customCustomRedirect
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('custom-custom_redirect')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $customCustomRedirect = null;
+
+    /**
+     * Custom options to be passed to the `custom-custom_tokenize` connector.
+     *
+     * @var ?array<string, mixed> $customCustomTokenize
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('custom-custom_tokenize')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<string, mixed>|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?array $customCustomTokenize = null;
+
+    /**
      * Custom options to be passed to the `cybersource-anti-fraud` connector.
      *
      * @var ?\Gr4vy\CybersourceAntiFraudOptions $cybersourceAntiFraud
@@ -735,6 +765,9 @@ class TransactionConnectionOptions
      * @param  ?\Gr4vy\BraintreeOptions  $braintreeCard
      * @param  ?\Gr4vy\ChaseBankOptions  $chaseorbitalBank
      * @param  ?\Gr4vy\ChaseOptions  $chaseorbitalCard
+     * @param  ?array<string, mixed>  $customCustomPush
+     * @param  ?array<string, mixed>  $customCustomRedirect
+     * @param  ?array<string, mixed>  $customCustomTokenize
      * @param  ?\Gr4vy\CybersourceAntiFraudOptions  $cybersourceAntiFraud
      * @param  ?\Gr4vy\CybersourceCardOptions  $cybersourceCard
      * @param  ?\Gr4vy\CybersourceOptions  $cybersourceIdeal
@@ -784,7 +817,7 @@ class TransactionConnectionOptions
      * @param  ?\Gr4vy\WpayPaytoOptions  $wpayPayto
      * @phpstan-pure
      */
-    public function __construct(?AccountUpdaterOptions $accountUpdater = null, ?AdyenOptions $adyenAch = null, ?AdyenOptions $adyenAfterpay = null, ?AdyenOptions $adyenCashappafterpay = null, ?AdyenOptions $adyenAlipay = null, ?AdyenCardOptions $adyenCard = null, ?AdyenOptions $adyenCashapp = null, ?AdyenOptions $adyenGcash = null, ?AdyenOptions $adyenGiropay = null, ?AdyenOptions $adyenIdeal = null, ?AdyenOptions $adyenKonbini = null, ?AdyenOptions $adyenPaybybank = null, ?AdyenOptions $adyenPaypay = null, ?AdyenPixOptions $adyenPix = null, ?AdyenSepaOptions $adyenSepa = null, ?AdyenOptions $adyenSeveneleven = null, ?AdyenOptions $adyenSofort = null, ?AdyenOptions $adyenSwish = null, ?AdyenOptions $adyenVipps = null, ?AffirmOptions $affirmAffirm = null, ?BraintreeOptions $braintreeCard = null, ?ChaseBankOptions $chaseorbitalBank = null, ?ChaseOptions $chaseorbitalCard = null, ?CybersourceAntiFraudOptions $cybersourceAntiFraud = null, ?CybersourceCardOptions $cybersourceCard = null, ?CybersourceOptions $cybersourceIdeal = null, ?CybersourceOptions $cybersourceKcp = null, ?DlocalCardOptions $dlocalCard = null, ?DlocalOptions $dlocalNequi = null, ?DlocalUPIOptions $dlocalUpi = null, ?DlocalPIXOptions $dlocalPix = null, ?DlocalOptions $dlocalGcash = null, ?EcommpayOptions $ecommpayCard = null, ?KlarnaOptions $klarnaKlarna = null, ?FiservOptions $fiservCard = null, ?ForterAntiFraudOptions $forterAntiFraud = null, ?LatitudeOptions $gemGem = null, ?LatitudeOptions $gemGemds = null, ?GivingBlockOptions $givingblockGivingblock = null, ?GoCardlessOptions $gocardlessGocardless = null, ?LatitudeOptions $latitudeLatitude = null, ?LatitudeOptions $latitudeLatitudeds = null, ?MastercardCardOptions $mastercardCard = null, ?MattildaTapiOptions $mattildaTapi = null, ?MattildaTapiOptions $mattildaTapifintechs = null, ?MonatoSpeiOptions $monatoSpei = null, ?MockCardOptions $mockCard = null, ?MockCardOptions $mockdsCard = null, ?NuveiOptions $nuveiCard = null, ?NuveiIDealOptions $nuveiIdeal = null, ?NuveiKlarnaOptions $nuveiKlarna = null, ?NuveiPSEOptions $nuveiPse = null, ?OxxoOptions $oxxoOxxo = null, ?PaypalOptions $paypalPaypal = null, ?PaypalDirectOrderOptions $paypalPaypaldirectorder = null, ?PaypalOptions $paypalPaypalpaylater = null, ?PowertranzOptions $powertranzCard = null, ?RepayBankOptions $repayBank = null, ?RiskifiedAntiFraudOptions $riskifiedAntiFraud = null, ?RyftCardOptions $ryftCard = null, ?StripeOptions $stripeAffirm = null, ?StripeCardOptions $stripeCard = null, ?StripeOptions $stripeKlarna = null, ?StripeOptions $stripeOnelink = null, ?StripeOptions $stripeStripe = null, ?TravelhubOptions $travelhubCard = null, ?TrustlyOptions $trustlyTrustly = null, ?WorldpayVapOptions $worldpayvapCard = null, ?WpayEverdaypayOptions $wpayEverydaypay = null, ?WpayPaytoOptions $wpayPayto = null)
+    public function __construct(?AccountUpdaterOptions $accountUpdater = null, ?AdyenOptions $adyenAch = null, ?AdyenOptions $adyenAfterpay = null, ?AdyenOptions $adyenCashappafterpay = null, ?AdyenOptions $adyenAlipay = null, ?AdyenCardOptions $adyenCard = null, ?AdyenOptions $adyenCashapp = null, ?AdyenOptions $adyenGcash = null, ?AdyenOptions $adyenGiropay = null, ?AdyenOptions $adyenIdeal = null, ?AdyenOptions $adyenKonbini = null, ?AdyenOptions $adyenPaybybank = null, ?AdyenOptions $adyenPaypay = null, ?AdyenPixOptions $adyenPix = null, ?AdyenSepaOptions $adyenSepa = null, ?AdyenOptions $adyenSeveneleven = null, ?AdyenOptions $adyenSofort = null, ?AdyenOptions $adyenSwish = null, ?AdyenOptions $adyenVipps = null, ?AffirmOptions $affirmAffirm = null, ?BraintreeOptions $braintreeCard = null, ?ChaseBankOptions $chaseorbitalBank = null, ?ChaseOptions $chaseorbitalCard = null, ?array $customCustomPush = null, ?array $customCustomRedirect = null, ?array $customCustomTokenize = null, ?CybersourceAntiFraudOptions $cybersourceAntiFraud = null, ?CybersourceCardOptions $cybersourceCard = null, ?CybersourceOptions $cybersourceIdeal = null, ?CybersourceOptions $cybersourceKcp = null, ?DlocalCardOptions $dlocalCard = null, ?DlocalOptions $dlocalNequi = null, ?DlocalUPIOptions $dlocalUpi = null, ?DlocalPIXOptions $dlocalPix = null, ?DlocalOptions $dlocalGcash = null, ?EcommpayOptions $ecommpayCard = null, ?KlarnaOptions $klarnaKlarna = null, ?FiservOptions $fiservCard = null, ?ForterAntiFraudOptions $forterAntiFraud = null, ?LatitudeOptions $gemGem = null, ?LatitudeOptions $gemGemds = null, ?GivingBlockOptions $givingblockGivingblock = null, ?GoCardlessOptions $gocardlessGocardless = null, ?LatitudeOptions $latitudeLatitude = null, ?LatitudeOptions $latitudeLatitudeds = null, ?MastercardCardOptions $mastercardCard = null, ?MattildaTapiOptions $mattildaTapi = null, ?MattildaTapiOptions $mattildaTapifintechs = null, ?MonatoSpeiOptions $monatoSpei = null, ?MockCardOptions $mockCard = null, ?MockCardOptions $mockdsCard = null, ?NuveiOptions $nuveiCard = null, ?NuveiIDealOptions $nuveiIdeal = null, ?NuveiKlarnaOptions $nuveiKlarna = null, ?NuveiPSEOptions $nuveiPse = null, ?OxxoOptions $oxxoOxxo = null, ?PaypalOptions $paypalPaypal = null, ?PaypalDirectOrderOptions $paypalPaypaldirectorder = null, ?PaypalOptions $paypalPaypalpaylater = null, ?PowertranzOptions $powertranzCard = null, ?RepayBankOptions $repayBank = null, ?RiskifiedAntiFraudOptions $riskifiedAntiFraud = null, ?RyftCardOptions $ryftCard = null, ?StripeOptions $stripeAffirm = null, ?StripeCardOptions $stripeCard = null, ?StripeOptions $stripeKlarna = null, ?StripeOptions $stripeOnelink = null, ?StripeOptions $stripeStripe = null, ?TravelhubOptions $travelhubCard = null, ?TrustlyOptions $trustlyTrustly = null, ?WorldpayVapOptions $worldpayvapCard = null, ?WpayEverdaypayOptions $wpayEverydaypay = null, ?WpayPaytoOptions $wpayPayto = null)
     {
         $this->accountUpdater = $accountUpdater;
         $this->adyenAch = $adyenAch;
@@ -809,6 +842,9 @@ class TransactionConnectionOptions
         $this->braintreeCard = $braintreeCard;
         $this->chaseorbitalBank = $chaseorbitalBank;
         $this->chaseorbitalCard = $chaseorbitalCard;
+        $this->customCustomPush = $customCustomPush;
+        $this->customCustomRedirect = $customCustomRedirect;
+        $this->customCustomTokenize = $customCustomTokenize;
         $this->cybersourceAntiFraud = $cybersourceAntiFraud;
         $this->cybersourceCard = $cybersourceCard;
         $this->cybersourceIdeal = $cybersourceIdeal;
