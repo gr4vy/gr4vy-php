@@ -13,7 +13,8 @@ and the back-office configuration surface, and reaches every API operation.
 
 ## Prerequisites
 
-- PHP 8.2+ and [Composer](https://getcomposer.org/).
+- PHP 8.3+ and [Composer](https://getcomposer.org/). The SDK runs on PHP 8.2+, but the
+  dev dependencies (`laravel/pint`) need 8.3.
 - The signing key for the E2E sandbox. Provide it either way:
   - Export it: `export PRIVATE_KEY="$(cat /path/to/private_key.pem)"`, **or**
   - Save it as `private_key.pem` in the repo root (git-ignored).
@@ -119,7 +120,7 @@ php scripts/endpoint-coverage.php
 
 - `e2e` runs the three E2E shards on PHP 8.3, on `main` only. The key comes from
   the `e2e` Environment, which only `main` can use, so PRs never run the live
-  suite. `offline` runs the offline suite on PHP 8.2–8.4 everywhere.
+  suite. `offline` runs the offline suite on PHP 8.3–8.6 everywhere.
 - `ci-complete` is the single stable required check. On a PR it means `offline`
   passed; on `main` it also means every E2E shard passed. Point branch rulesets
   at **`ci-complete`**, not the per-shard matrix jobs.
