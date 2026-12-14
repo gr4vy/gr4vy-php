@@ -669,13 +669,8 @@ class PaymentServicesSDK
      */
     public function get(string $paymentServiceId, ?string $merchantAccountId = null, ?Options $options = null): GetPaymentServiceResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 200,
                 maxIntervalMs: 200,
@@ -895,13 +890,8 @@ class PaymentServicesSDK
      */
     private function listIndividual(?ListPaymentServicesRequest $request = null, ?Options $options = null): ListPaymentServicesResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 200,
                 maxIntervalMs: 200,

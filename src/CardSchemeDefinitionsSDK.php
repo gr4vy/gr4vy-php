@@ -56,13 +56,8 @@ class CardSchemeDefinitionsSDK
      */
     public function list(?string $merchantAccountId = null, ?Options $options = null): ListCardSchemeDefinitionsResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 200,
                 maxIntervalMs: 200,

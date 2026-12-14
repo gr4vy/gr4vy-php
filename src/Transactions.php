@@ -70,14 +70,16 @@ class Transactions
      *
      * @param  string  $transactionId
      * @param  ?string  $merchantAccountId
+     * @param  ?string  $idempotencyKey
      * @return \Gr4vy\CancelTransactionResponse
      * @throws \Gr4vy\Errors\APIException
      */
-    public function cancel(string $transactionId, ?string $merchantAccountId = null, ?Options $options = null): CancelTransactionResponse
+    public function cancel(string $transactionId, ?string $merchantAccountId = null, ?string $idempotencyKey = null, ?Options $options = null): CancelTransactionResponse
     {
         $request = new CancelTransactionRequest(
             transactionId: $transactionId,
             merchantAccountId: $merchantAccountId,
+            idempotencyKey: $idempotencyKey,
         );
         $baseUrl = $this->sdkConfiguration->getTemplatedServerUrl();
         $url = Utils\Utils::generateUrl($baseUrl, '/transactions/{transaction_id}/cancel', CancelTransactionRequest::class, $request, $this->sdkConfiguration->globals);
@@ -693,13 +695,8 @@ class Transactions
      */
     public function get(string $transactionId, ?string $merchantAccountId = null, ?Options $options = null): GetTransactionResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 200,
                 maxIntervalMs: 200,
@@ -1131,13 +1128,8 @@ class Transactions
      */
     private function listIndividual(?ListTransactionsRequest $request = null, ?Options $options = null): ListTransactionsResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 200,
                 maxIntervalMs: 200,
