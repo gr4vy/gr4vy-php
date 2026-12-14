@@ -464,13 +464,8 @@ class BuyersShippingDetails
      */
     public function get(string $buyerId, string $shippingDetailsId, ?string $merchantAccountId = null, ?Options $options = null): GetBuyerShippingDetailsResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 200,
                 maxIntervalMs: 200,
@@ -692,13 +687,8 @@ class BuyersShippingDetails
      */
     public function list(string $buyerId, ?string $merchantAccountId = null, ?Options $options = null): ListBuyerShippingDetailsResponse
     {
-        $retryConfig = null;
-        if ($options) {
-            $retryConfig = $options->retryConfig;
-        }
-        if ($retryConfig === null && $this->sdkConfiguration->retryConfig) {
-            $retryConfig = $this->sdkConfiguration->retryConfig;
-        } else {
+        $retryConfig = $options->retryConfig ?? $this->sdkConfiguration->retryConfig;
+        if ($retryConfig === null) {
             $retryConfig = new Retry\RetryConfigBackoff(
                 initialIntervalMs: 200,
                 maxIntervalMs: 200,
