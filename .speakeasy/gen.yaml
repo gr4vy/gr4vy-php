@@ -40,7 +40,8 @@ php:
       lcobucci/jwt: ^5.5.0
       paragonie/sodium_compat_ext_sodium: '>= 1'
       ramsey/uuid: ^4.7.6
-    require-dev: {}
+    require-dev:
+      laravel/pint: 1.32.3
   baseErrorName: SDKError
   clientServerStatusCodesAsErrors: true
   defaultErrorName: APIException
