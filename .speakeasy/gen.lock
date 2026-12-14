@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 16ed6937-9038-4c34-a8b6-e4732948f250
 management:
-  docChecksum: d41d8d407f4c832cace1038113b471cf
+  docChecksum: 968b9aa3e5e97f8e6d37bc38ab5da257
   docVersion: 1.0.0
   speakeasyVersion: 1.814.3
   generationVersion: 2.973.1
-  releaseVersion: 1.7.58
-  configChecksum: 4aa89b414499de58cdc78c8c2c7f60d1
+  releaseVersion: 1.7.59
+  configChecksum: 28e98970ed7ecec74c21e8686f415e12
   repoURL: https://github.com/gr4vy/gr4vy-php.git
   installationURL: https://github.com/gr4vy/gr4vy-php.git
   published: true
 persistentEdits:
-  generation_id: acc3e1b2-21e0-451e-a757-eb99197d6d65
-  pristine_commit_hash: 9dadc1c8b6ec025d264b8adf0f816c8831864503
-  pristine_tree_hash: 5fc3b5214cc7961b8e6d6fdf746097bdb08722e1
+  generation_id: d1aee350-b28a-45f2-9d4d-3beaed8ef4cc
+  pristine_commit_hash: db7303b157500d4d62c9fc2b67457598b6ae5041
+  pristine_tree_hash: fa0e41dc1396c0810207c9edc00aee168cbd1412
 features:
   php:
     constsAndDefaults: 0.2.2
@@ -2125,12 +2125,12 @@ trackedFiles:
     pristine_git_object: 236fb760fc0763a7bec931fcde47ed507c484519
   docs/ThreeDSecureScenarioOutcome.md:
     id: 66cb59bb7ef8
-    last_write_checksum: sha1:e545d8ceefe104ece4f1808b7cce41ae4b19bb34
-    pristine_git_object: b59a23bc426ec947c751d830040d927e19da86ea
+    last_write_checksum: sha1:4901bf85840f2a9df24627481196e46b63ab4aa7
+    pristine_git_object: dce6fc565fae961cb5c24d088d76b8596c599a79
   docs/ThreeDSecureScenarioOutcomeAuthentication.md:
     id: 4fdfee16dedf
-    last_write_checksum: sha1:b8ffb77ceb33759c2794488c9078d81c915c1dc5
-    pristine_git_object: da26a7c44b70beecfa764b42618cb713847e6891
+    last_write_checksum: sha1:7d9dc6adb353dc5482c0dd89c95046bf63029ed6
+    pristine_git_object: 4bd24354e89c0fcbbbcff1e060d56b8cabb8a01f
   docs/ThreeDSecureScenarioOutcomeResult.md:
     id: 07adca40d2d7
     last_write_checksum: sha1:1877b39a42447a7ef3a42d2d3942f5cea7e2576c
@@ -2197,8 +2197,8 @@ trackedFiles:
     pristine_git_object: 700bc06d1cfe8d6291e3735678efa474b4490f05
   docs/TransactionConnectionOptions.md:
     id: 2090a0a8d02d
-    last_write_checksum: sha1:0114b2ee5da7d06c1b54862c42183698126add1c
-    pristine_git_object: 59674a7116862006951db0d5de7fd91a9f82edcd
+    last_write_checksum: sha1:2f4b0f235a8301ef701937fb28696e20fc7899c8
+    pristine_git_object: 9c73a03151da467d749d047f6ca7153ea53c54a3
   docs/TransactionCreate.md:
     id: 66c310d46bd7
     last_write_checksum: sha1:f6d23ed574653a577cbc0004bd7a2337e5ead9c0
@@ -4793,8 +4793,8 @@ trackedFiles:
     pristine_git_object: e176bdc6e712633942afda5189209d52723fd2c5
   src/SDKConfiguration.php:
     id: 9d60ab0bec0b
-    last_write_checksum: sha1:da2f887de43b3a784230edb7f70c05cbb7a62843
-    pristine_git_object: 8f72142dab46695f545155a0f69d5354b68b5d8f
+    last_write_checksum: sha1:9a09414197b9bbe6550e286d6286c67322213a08
+    pristine_git_object: b21ec59c84f68e513682472fcd43d21ca3d4d159
   src/SEPABankPaymentMethodCreate.php:
     id: fe251daedf19
     last_write_checksum: sha1:0822d5d536788d0bf5b1be4fe4a17ee9316eb6a3
@@ -4905,8 +4905,8 @@ trackedFiles:
     pristine_git_object: 5aedb538b8418516cfe34cb238f538e11363242e
   src/ThreeDSecureScenarioOutcome.php:
     id: 0edd47406ffa
-    last_write_checksum: sha1:2afb1c7c8ebee5493ab595522de253b89b6ea82b
-    pristine_git_object: cb1813da2802f374cc1fa34db0e84621af554a0d
+    last_write_checksum: sha1:eb6eb7848f8d151e52f5242581e141d179e9efec
+    pristine_git_object: 64faaf40325bda11aff30ba839fc7317ea0abd37
   src/ThreeDSecureScenarioOutcomeAuthentication.php:
     id: daa9a2ed9882
     last_write_checksum: sha1:2144550ee1682d3ceea9dc99fa88c557494a6c8d
@@ -4981,8 +4981,8 @@ trackedFiles:
     pristine_git_object: cf6fd1ee94e03364e9ede38b6addef0725500153
   src/TransactionConnectionOptions.php:
     id: 5be61f414c4c
-    last_write_checksum: sha1:577acc13c2bb40d1c15a8c1eb10d20a1e8e53ded
-    pristine_git_object: 7d2cf09c164750ff481df79796ae827b45b0b177
+    last_write_checksum: sha1:5dc8240b3d5aaf53c277076293d5b254541d6d3f
+    pristine_git_object: 83d26ae15c0cce1c4264076f1d6346db0c3df22e
   src/TransactionCreate.php:
     id: 18627f38c6cb
     last_write_checksum: sha1:d60c33deb395397a62357ad5e990fac528f2c551
@@ -9698,9 +9698,7 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: |
-  ## Php SDK Changes:
-  * `sdk->transactions->cancel()`:  `request.idempotencyKey` **Added**
+releaseNotes: "## Php SDK Changes:\n* `sdk->transactions->create()`: \n  *  `request.transactionCreate->connectionOptions` **Changed**\n* `sdk->transactions->update()`: \n  *  `request.transactionUpdate->connectionOptions` **Changed**\n* `sdk->payment-links->create()`: \n  *  `request.paymentLinkCreate->connectionOptions` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - USAGE.md

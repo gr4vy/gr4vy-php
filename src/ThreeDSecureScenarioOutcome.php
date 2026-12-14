@@ -29,7 +29,7 @@ class ThreeDSecureScenarioOutcome
     public ?string $version = null;
 
     /**
-     * 3DS result value. Required if authentication status is "C".
+     * 3DS result value. Required if authentication status is "C", ignored otherwise.
      *
      * @var ?\Gr4vy\ThreeDSecureScenarioOutcomeResult $result
      */
