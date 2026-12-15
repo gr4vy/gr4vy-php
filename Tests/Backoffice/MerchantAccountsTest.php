@@ -87,33 +87,36 @@ final class MerchantAccountsTest extends MerchantTestCase
     }
 
     /**
-     * The feature is off in the sandbox, so these answer 403. Create sends an
-     * http:// website, so the test never enrolls a merchant if it is turned on.
+     * Enrolls a merchant of its own, because an enrollment turns on network tokens
+     * for the whole merchant account. The sandbox simulates the card scheme.
      */
     #[Test]
     public function network_token_enrollments(): void
     {
-        $enrollments = $this->sdk()->merchantAccounts->networkTokenEnrollments;
-        $mid = $this->merchantAccountId();
+        $sdk = TestEnvironment::createClient($this->merchant()->privateKey);
+        $id = strtolower(bin2hex(random_bytes(8)));
 
-        Reach::reaches(
-            fn () => $this->firstOf($enrollments->list(new ListNetworkTokenEnrollmentsRequest(merchantAccountId: $mid))),
-            'merchantAccounts.networkTokenEnrollments.list',
-        );
-        Reach::reaches(
-            fn () => $enrollments->create(
-                new MastercardNetworkTokenEnrollmentCreate(
-                    legalName: 'E2E Merchant Ltd',
-                    displayName: 'E2E Merchant',
-                    websiteUrl: 'http://example.com',
-                ),
-                $mid,
+        self::trackMerchantAccount($id, $this->merchant()->privateKey);
+        $sdk->merchantAccounts->create(new MerchantAccountCreate(id: $id, displayName: 'Enrollment'));
+
+        $enrollments = $sdk->merchantAccounts->networkTokenEnrollments;
+        $created = $enrollments->create(
+            new MastercardNetworkTokenEnrollmentCreate(
+                legalName: 'E2E Merchant Ltd',
+                displayName: 'E2E Merchant',
+                websiteUrl: 'https://www.example.com',
             ),
-            'merchantAccounts.networkTokenEnrollments.create',
-        );
-        Reach::reaches(
-            fn () => $enrollments->get($mid, self::MISSING_ID),
-            'merchantAccounts.networkTokenEnrollments.get',
-        );
+            $id,
+        )->networkTokenEnrollment;
+        $this->assertSame('mastercard', $created->scheme);
+        $this->assertSame('succeeded', $created->status);
+
+        $page = $this->firstOf($enrollments->list(new ListNetworkTokenEnrollmentsRequest(merchantAccountId: $id)));
+        $items = $page->networkTokenEnrollments->items;
+        $this->assertCount(1, $items);
+        $this->assertSame($created->id, $items[0]->id);
+
+        $fetched = $enrollments->get($id, $created->id)->networkTokenEnrollment;
+        $this->assertSame($created->id, $fetched->id);
     }
 }
