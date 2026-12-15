@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Gr4vy\Tests\Backoffice;
 
+use Gr4vy\ListNetworkTokenEnrollmentsRequest;
+use Gr4vy\MastercardNetworkTokenEnrollmentCreate;
 use Gr4vy\MerchantAccountCreate;
 use Gr4vy\MerchantAccountThreeDSConfigurationCreate;
 use Gr4vy\MerchantAccountThreeDSConfigurationUpdate;
@@ -81,6 +83,36 @@ final class MerchantAccountsTest extends MerchantTestCase
         Reach::reaches(
             fn () => $sdk->merchantAccounts->threeDsConfiguration->delete($mid, self::MISSING_ID),
             'merchantAccounts.threeDsConfiguration.delete',
+        );
+    }
+
+    /**
+     * Create sends an http:// website, which the API rejects before it contacts
+     * the card scheme, so the test never enrolls a merchant.
+     */
+    #[Test]
+    public function network_token_enrollments(): void
+    {
+        $enrollments = $this->sdk()->merchantAccounts->networkTokenEnrollments;
+        $mid = $this->merchantAccountId();
+
+        $page = $this->firstOf($enrollments->list(new ListNetworkTokenEnrollmentsRequest(merchantAccountId: $mid)));
+        $this->assertNotNull($page);
+
+        Reach::reaches(
+            fn () => $enrollments->create(
+                new MastercardNetworkTokenEnrollmentCreate(
+                    legalName: 'E2E Merchant Ltd',
+                    displayName: 'E2E Merchant',
+                    websiteUrl: 'http://example.com',
+                ),
+                $mid,
+            ),
+            'merchantAccounts.networkTokenEnrollments.create',
+        );
+        Reach::reaches(
+            fn () => $enrollments->get($mid, self::MISSING_ID),
+            'merchantAccounts.networkTokenEnrollments.get',
         );
     }
 }
