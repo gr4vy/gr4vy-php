@@ -87,8 +87,8 @@ final class MerchantAccountsTest extends MerchantTestCase
     }
 
     /**
-     * Create sends an http:// website, which the API rejects before it contacts
-     * the card scheme, so the test never enrolls a merchant.
+     * The feature is off in the sandbox, so these answer 403. Create sends an
+     * http:// website, so the test never enrolls a merchant if it is turned on.
      */
     #[Test]
     public function network_token_enrollments(): void
@@ -96,9 +96,10 @@ final class MerchantAccountsTest extends MerchantTestCase
         $enrollments = $this->sdk()->merchantAccounts->networkTokenEnrollments;
         $mid = $this->merchantAccountId();
 
-        $page = $this->firstOf($enrollments->list(new ListNetworkTokenEnrollmentsRequest(merchantAccountId: $mid)));
-        $this->assertNotNull($page);
-
+        Reach::reaches(
+            fn () => $this->firstOf($enrollments->list(new ListNetworkTokenEnrollmentsRequest(merchantAccountId: $mid))),
+            'merchantAccounts.networkTokenEnrollments.list',
+        );
         Reach::reaches(
             fn () => $enrollments->create(
                 new MastercardNetworkTokenEnrollmentCreate(
