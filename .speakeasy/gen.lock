@@ -1,23 +1,23 @@
 lockVersion: 2.0.0
 id: 16ed6937-9038-4c34-a8b6-e4732948f250
 management:
-  docChecksum: 968b9aa3e5e97f8e6d37bc38ab5da257
+  docChecksum: f1c110e27ca082b3133f3bcb63650474
   docVersion: 1.0.0
-  speakeasyVersion: 1.814.3
-  generationVersion: 2.973.1
-  releaseVersion: 1.7.59
-  configChecksum: 28e98970ed7ecec74c21e8686f415e12
+  speakeasyVersion: 1.814.4
+  generationVersion: 2.973.3
+  releaseVersion: 1.7.60
+  configChecksum: 22836f97556283c5325d347d0d20ece4
   repoURL: https://github.com/gr4vy/gr4vy-php.git
   installationURL: https://github.com/gr4vy/gr4vy-php.git
   published: true
 persistentEdits:
-  generation_id: d1aee350-b28a-45f2-9d4d-3beaed8ef4cc
-  pristine_commit_hash: db7303b157500d4d62c9fc2b67457598b6ae5041
-  pristine_tree_hash: fa0e41dc1396c0810207c9edc00aee168cbd1412
+  generation_id: 5c120251-d3a9-456e-9871-583fefc1e57f
+  pristine_commit_hash: 953befa9e1a775f9b071d57cfebbf3c33ecdcdca
+  pristine_tree_hash: d8ac6f8ae3d778c8caa8d5b473c2ab259198af85
 features:
   php:
     constsAndDefaults: 0.2.2
-    core: 3.9.30
+    core: 3.9.31
     deprecations: 2.81.1
     flattening: 2.81.2
     globalSecurity: 2.81.12
@@ -45,8 +45,8 @@ trackedFiles:
     pristine_git_object: c15dc1e08dcc3003a2d25fb2480af1b757558bfa
   composer.json:
     id: 3957b91a0d84
-    last_write_checksum: sha1:d9c494a0f91df43b2092df3faaa0c8630a88c577
-    pristine_git_object: e37e0646631c626f441eef2d2479eac4c7b63e5e
+    last_write_checksum: sha1:bd26531e4ce91a961de03ae97166acdd198e6dfe
+    pristine_git_object: dcd3e8804570b7e1c9bd8c79e68d10de3acd9927
   docs/ACHBankPaymentMethodCreate.md:
     id: 5b5ed698372f
     last_write_checksum: sha1:1ac28f223ac7841df7907daaf82d124173fe471d
@@ -227,10 +227,6 @@ trackedFiles:
     id: "210911487873"
     last_write_checksum: sha1:93cd0e6152466d5acb86529133177b39e715975d
     pristine_git_object: 6c275ee36305bb5d8061584ca504ce52f6091d4d
-  docs/Body.md:
-    id: 565f2d033e82
-    last_write_checksum: sha1:624a41db27819e48284172c03a667e7316c311c7
-    pristine_git_object: 1ebe73bc3ac29bf42288c77149c10e37d4564d9a
   docs/BraintreeDynamicDataFieldsOptions.md:
     id: 4f7ba49cc125
     last_write_checksum: sha1:7da26cc19ba1e025e6f10fde31b616977ff9e047
@@ -443,6 +439,22 @@ trackedFiles:
     id: 72cd599c7540
     last_write_checksum: sha1:f5e62ad1c1f67b91e793fb870660e6b29d0fa5e0
     pristine_git_object: 14874a21858a5d578ad53da2b2d7c8b98e416889
+  docs/CreateNetworkTokenEnrollmentBody.md:
+    id: b0981809d470
+    last_write_checksum: sha1:4d23972f19176899d37933cd06093d2e0ec6f3f0
+    pristine_git_object: ed9e82147f9929b6c8fb9415c762788d9daf96f4
+  docs/CreateNetworkTokenEnrollmentRequest.md:
+    id: b3a10de89b49
+    last_write_checksum: sha1:67925d1be0dcdae90732d96df18a0de65a2dbd02
+    pristine_git_object: b28167e39c0f102dcf109964874dab3055fb9690
+  docs/CreateNetworkTokenEnrollmentResponse.md:
+    id: 66d07fc0f0bf
+    last_write_checksum: sha1:0a27ee2e3d99696c157be75275c9bd269a9ca3f2
+    pristine_git_object: f46048ef32379f03cd883610b8a2284b329a4a67
+  docs/CreatePaymentMethodBody.md:
+    id: 43d28312b7d9
+    last_write_checksum: sha1:e50b69f0c25e25ba252ee93ffca2d036a1435327
+    pristine_git_object: 3769fac9a753e035d27d90917d49407c1c944234
   docs/CreatePaymentMethodNetworkTokenCryptogramRequest.md:
     id: 3afad0d53f97
     last_write_checksum: sha1:e309a96d584cdaa47148e7ca2ff8696240c55034
@@ -469,8 +481,8 @@ trackedFiles:
     pristine_git_object: 5bdd8278fb8513bee0067907b802dcba8aef1d1b
   docs/CreatePaymentMethodRequest.md:
     id: 502e135ddb27
-    last_write_checksum: sha1:f45f3bd425faeebde6aa7196685f17eafb353816
-    pristine_git_object: 4e2401a7e5ba2e2c937b539afe726a1150454a5a
+    last_write_checksum: sha1:b2467325ddff821a2bf9aeeb11fdde3b73d9875b
+    pristine_git_object: c5fe7502e4019ac1511840d9cb6eabd7af6e75c9
   docs/CreatePaymentMethodResponse.md:
     id: 7727d35a5df0
     last_write_checksum: sha1:2f6ae59aaaa2d67e41c45d4d8573167c2ac7f44f
@@ -1471,6 +1483,10 @@ trackedFiles:
     id: 0b74deff1776
     last_write_checksum: sha1:7e395e79ee0e734856cc7b7b89c2dc9fb1660349
     pristine_git_object: c1751c29f69e20d26d9e59152d03db16f4d9a920
+  docs/MastercardNetworkTokenEnrollmentCreate.md:
+    id: 7d05f33552f5
+    last_write_checksum: sha1:2a52b76e5845c6878ccb9a009acf56b0f2e17472
+    pristine_git_object: c265cc7657287736f5fdff6531fdff879e0b7f39
   docs/MattildaTapiOptions.md:
     id: 0de3da795858
     last_write_checksum: sha1:71c8f89bc9c493e6edffc04682e9d59700bc53ed
@@ -1543,6 +1559,14 @@ trackedFiles:
     id: 582900f812c9
     last_write_checksum: sha1:4cc1e69fc8be395235480f3e5464294195ccd186
     pristine_git_object: 912cf584636a8e8f1ac7c9f8a8c32759f0742a18
+  docs/NetworkTokenEnrollmentAcquirer.md:
+    id: e9465edfe07e
+    last_write_checksum: sha1:30b098a354f6b78ec599066b64f2cf767eadabf4
+    pristine_git_object: 0fdb29c555dcf135d8c6cbf1c6c969f9bf591850
+  docs/NetworkTokenEnrollmentBusinessIdentification.md:
+    id: 7cc8b118f78a
+    last_write_checksum: sha1:0029def94ff2d91f0a820f1dd21f38a8219aba7e
+    pristine_git_object: d207f7ab95905978dcc1e44bc37f8cc8e2029f9a
   docs/NetworkTokenEnrollmentCreator.md:
     id: 602554a053f1
     last_write_checksum: sha1:ba89abab2a5867f657870e015964ee778d133fba
@@ -2391,6 +2415,10 @@ trackedFiles:
     id: 11f01f28b50b
     last_write_checksum: sha1:578f5aba94f6277acc3834a1f86688b3c9ff5410
     pristine_git_object: 4d3dac0d003dcdccfec443ee61b979539c79d51d
+  docs/VisaNetworkTokenEnrollmentCreate.md:
+    id: 7bea21d38a97
+    last_write_checksum: sha1:a9b8d1bb2308d96a36bfe9bb0405cdb40dcfe440
+    pristine_git_object: 0381d57d2ed386a74d448786c8e318b7f77f3199
   docs/VoidTransactionRequest.md:
     id: 942240b03007
     last_write_checksum: sha1:257e7f3e700f56e885912249da5aca51a4ad5052
@@ -2509,8 +2537,8 @@ trackedFiles:
     pristine_git_object: 8f9cf47876049fb8bbee242188daaf27403a0aec
   docs/sdks/merchantaccountsnetworktokenenrollments/README.md:
     id: 9e7f62318bdf
-    last_write_checksum: sha1:ff17816106af4fe600afdeb5c4ed1aa9e99c55af
-    pristine_git_object: 6dd38f085aa609a54c3e8054bb5ccf436bf26674
+    last_write_checksum: sha1:83d837474cd09b1524a20f7f236f095391de9283
+    pristine_git_object: 173432fe9833fdda6336440f4770b78f276b7df1
   docs/sdks/merchantaccountssdk/README.md:
     id: 39108cecfab1
     last_write_checksum: sha1:5b3946f05b73f5cadcc0b68014782565159aff16
@@ -2533,8 +2561,8 @@ trackedFiles:
     pristine_git_object: 22a43d0bae0f70d30e6081f2d83005d019c4fe1b
   docs/sdks/paymentmethodssdk/README.md:
     id: d1b6df07187c
-    last_write_checksum: sha1:1e854e18541640e7cafb828e904d1871167632d7
-    pristine_git_object: 1dd8060cd763d88dd397b36b88fb14b7f0aa3675
+    last_write_checksum: sha1:4359223ff62bffc2eb4a24be5db610fc3854ecf9
+    pristine_git_object: 7cbebc7c3a410e2543c579a7ce157ffb96c68f87
   docs/sdks/paymentoptionssdk/README.md:
     id: 11172237c4a0
     last_write_checksum: sha1:560f456b1c46a5294ef43c60631dc4e58def0051
@@ -3055,6 +3083,14 @@ trackedFiles:
     id: a50972eb8b94
     last_write_checksum: sha1:8b20ddd3c8463c59414cf536b2e564c6660fdfd2
     pristine_git_object: 8b7dcea84f4ee772b4fe223b92d18b28a3ae8e46
+  src/CreateNetworkTokenEnrollmentRequest.php:
+    id: 934912e37209
+    last_write_checksum: sha1:234630091d624f1e49cbed617f5f9dcdeee0c952
+    pristine_git_object: 8b066ed752597c827f4330bee9dabb896e10ad36
+  src/CreateNetworkTokenEnrollmentResponse.php:
+    id: 7e9b0578d5eb
+    last_write_checksum: sha1:356ea0e05c1f274fd70849f75af9567a565ace2b
+    pristine_git_object: 3832cf6532fd33413f1faf9a589034044ccbddb9
   src/CreatePaymentMethodNetworkTokenCryptogramRequest.php:
     id: a13d6cc17490
     last_write_checksum: sha1:b79bfe885add4c74102a24fa9a1115abdc759127
@@ -4211,6 +4247,10 @@ trackedFiles:
     id: 1ba2375470e2
     last_write_checksum: sha1:0375a5e0e7fdbed3cd026080b563b4649609cb95
     pristine_git_object: e958d22b6ca8cf9bd2974d639c8d0a662d1fad8d
+  src/MastercardNetworkTokenEnrollmentCreate.php:
+    id: 8df8d001180e
+    last_write_checksum: sha1:276047e6e173252778ccd80422a5d9325c0c27b9
+    pristine_git_object: 55e933c01a8c03465a2c1693ff8bb8d0a3f8c839
   src/MattildaTapiOptions.php:
     id: 0748f995f9ef
     last_write_checksum: sha1:1f3e0ca1754149bf161bb5d2b07f878c79be01c9
@@ -4253,8 +4293,8 @@ trackedFiles:
     pristine_git_object: 21dd6069f23ca41b7b42bedec611582afdd11405
   src/MerchantAccountsNetworkTokenEnrollments.php:
     id: 27bdd2ba620d
-    last_write_checksum: sha1:9707c0c6195c169713ea1c6bfec02ece2e15d793
-    pristine_git_object: a0297da6f5b7050b109732b53d9f3f68e4e07919
+    last_write_checksum: sha1:a0c8c7cb1cc455bbb2050ed94b2fa107f01b4efd
+    pristine_git_object: 0d38eca939ba3534e27ad99fd49ac13836b35381
   src/MerchantAccountsSDK.php:
     id: 45c9de30fc49
     last_write_checksum: sha1:b0990e2797fe86dd45020ddae0ba927b190f33bc
@@ -4291,6 +4331,14 @@ trackedFiles:
     id: 6f508f233654
     last_write_checksum: sha1:aa0a1b829c984914dabf536984f5c9250284717b
     pristine_git_object: 3897adffb60b213135a16b25034e4661230e909a
+  src/NetworkTokenEnrollmentAcquirer.php:
+    id: 7ecfaea6fb68
+    last_write_checksum: sha1:bfea8289dbff27519c43c638fdb9ee6b55cf7583
+    pristine_git_object: a2166633c3cd105cf5bfd5f6f397eb1b6bf1a0ac
+  src/NetworkTokenEnrollmentBusinessIdentification.php:
+    id: e3848cd9d04a
+    last_write_checksum: sha1:ba11e7e232a5e242078f732b0160304c1ff981bf
+    pristine_git_object: 3bd06b8129cf57d7b35b2f59b98dfa86f8b0fc6f
   src/NetworkTokenEnrollmentCreator.php:
     id: 773dbb333345
     last_write_checksum: sha1:5e5e0f26c2a1bf4019e1116bb7d43eb16e5c4bae
@@ -4793,8 +4841,8 @@ trackedFiles:
     pristine_git_object: e176bdc6e712633942afda5189209d52723fd2c5
   src/SDKConfiguration.php:
     id: 9d60ab0bec0b
-    last_write_checksum: sha1:9a09414197b9bbe6550e286d6286c67322213a08
-    pristine_git_object: b21ec59c84f68e513682472fcd43d21ca3d4d159
+    last_write_checksum: sha1:11c99d518f80dcb4ec1d4c8e6b159e6b6c872468
+    pristine_git_object: 8cf857f726ad61700d41ec34842eb7ff03b96c15
   src/SEPABankPaymentMethodCreate.php:
     id: fe251daedf19
     last_write_checksum: sha1:0822d5d536788d0bf5b1be4fe4a17ee9316eb6a3
@@ -5327,6 +5375,10 @@ trackedFiles:
     id: 8827cd8723e3
     last_write_checksum: sha1:cea6bd0a2663cf66ab839b3d1af2a1cce2ef06f6
     pristine_git_object: b8b17ba21492a7874b4651dc4ac2eed7a4ff13ab
+  src/VisaNetworkTokenEnrollmentCreate.php:
+    id: 362441de981f
+    last_write_checksum: sha1:a826f4e9e1264c66100f525d362a66fd100fe6df
+    pristine_git_object: 75fc1716672332149d8d924399fc9d02cc257064
   src/VoidTransactionRequest.php:
     id: 9853c366e109
     last_write_checksum: sha1:28db200760109129699bdacd951920be589bb03e
@@ -9696,9 +9748,45 @@ examples:
           application/json: {"type": "error", "code": "bad_gateway", "status": 502, "message": "Request could not be processed"}
         "504":
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
+  create_network_token_enrollment:
+    speakeasy-default-create-network-token-enrollment:
+      parameters:
+        path:
+          merchant_account_id: "merchant-12345"
+      requestBody:
+        application/json: {"scheme": "mastercard", "legal_name": "Example Brand Ltd", "display_name": "Example Brand", "website_url": "https://www.example.com"}
+      responses:
+        "201":
+          application/json: {"type": "network-token-enrollment", "id": "b0a3c3f2-6a8e-4d2e-9a43-1f6f3b1c2d10", "merchant_account_id": "merchant-12345", "scheme": "<value>", "status": "<value>", "app_id": "89e15184-ec62-4c54-9921-5c4817c17487", "accept_existing_registration": false, "created_at": "2013-07-16T19:23:00.000+00:00", "updated_at": "2013-07-16T19:23:00.000+00:00"}
+        "400":
+          application/json: {"type": "error", "code": "bad_request", "status": 400, "message": "Request failed validation"}
+        "401":
+          application/json: {"type": "error", "code": "unauthorized", "status": 401, "message": "No valid API authentication found"}
+        "403":
+          application/json: {"type": "error", "code": "forbidden", "status": 403, "message": "Request failed validation"}
+        "404":
+          application/json: {"type": "error", "code": "not_found", "status": 404, "message": "The resource could not be found"}
+        "405":
+          application/json: {"type": "error", "code": "method_not_allowed", "status": 405, "message": "Method Not Allowed"}
+        "409":
+          application/json: {"type": "error", "code": "duplicate_record", "status": 409, "message": "Request failed validation"}
+        "422":
+          application/json: {}
+        "425":
+          application/json: {"type": "error", "code": "too_early", "status": 425, "message": "Request failed validation"}
+        "429":
+          application/json: {"type": "error", "code": "too_many_requests", "status": 429, "message": "Request failed validation"}
+        "500":
+          application/json: {"type": "error", "code": "server_error", "status": 500, "message": "Request could not be processed"}
+        "502":
+          application/json: {"type": "error", "code": "bad_gateway", "status": 502, "message": "Request could not be processed"}
+        "504":
+          application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Php SDK Changes:\n* `sdk->transactions->create()`: \n  *  `request.transactionCreate->connectionOptions` **Changed**\n* `sdk->transactions->update()`: \n  *  `request.transactionUpdate->connectionOptions` **Changed**\n* `sdk->payment-links->create()`: \n  *  `request.paymentLinkCreate->connectionOptions` **Changed**\n"
+releaseNotes: |
+  ## Php SDK Changes:
+  * `sdk->merchant-accounts->networkTokenEnrollments->create()`: **Added**
 generatedFiles:
   - .gitattributes
   - USAGE.md
