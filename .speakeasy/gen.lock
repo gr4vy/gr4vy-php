@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 16ed6937-9038-4c34-a8b6-e4732948f250
 management:
-  docChecksum: f1c110e27ca082b3133f3bcb63650474
+  docChecksum: fbf0174945a51a0cf555424a61ad1677
   docVersion: 1.0.0
   speakeasyVersion: 1.814.4
   generationVersion: 2.973.3
-  releaseVersion: 1.7.60
-  configChecksum: 22836f97556283c5325d347d0d20ece4
+  releaseVersion: 1.7.61
+  configChecksum: c80f8b9414bd9e9b940a421284b31532
   repoURL: https://github.com/gr4vy/gr4vy-php.git
   installationURL: https://github.com/gr4vy/gr4vy-php.git
   published: true
 persistentEdits:
-  generation_id: 5c120251-d3a9-456e-9871-583fefc1e57f
-  pristine_commit_hash: 953befa9e1a775f9b071d57cfebbf3c33ecdcdca
-  pristine_tree_hash: d8ac6f8ae3d778c8caa8d5b473c2ab259198af85
+  generation_id: 6f2fe04b-21a0-4446-8aff-4134a781c25c
+  pristine_commit_hash: a76d779304cef439ff756e883140248fa8401a21
+  pristine_tree_hash: b8120fd385669cad43372ca7c1dd52ebc54e852f
 features:
   php:
     constsAndDefaults: 0.2.2
@@ -45,8 +45,8 @@ trackedFiles:
     pristine_git_object: c15dc1e08dcc3003a2d25fb2480af1b757558bfa
   composer.json:
     id: 3957b91a0d84
-    last_write_checksum: sha1:bd26531e4ce91a961de03ae97166acdd198e6dfe
-    pristine_git_object: dcd3e8804570b7e1c9bd8c79e68d10de3acd9927
+    last_write_checksum: sha1:39d35fc363b2a75957e66f8e00ce526e702ec380
+    pristine_git_object: 7a3f52b95845406ebd384ae3479ca5058999a295
   docs/ACHBankPaymentMethodCreate.md:
     id: 5b5ed698372f
     last_write_checksum: sha1:1ac28f223ac7841df7907daaf82d124173fe471d
@@ -2221,8 +2221,8 @@ trackedFiles:
     pristine_git_object: 700bc06d1cfe8d6291e3735678efa474b4490f05
   docs/TransactionConnectionOptions.md:
     id: 2090a0a8d02d
-    last_write_checksum: sha1:2f4b0f235a8301ef701937fb28696e20fc7899c8
-    pristine_git_object: 9c73a03151da467d749d047f6ca7153ea53c54a3
+    last_write_checksum: sha1:80fec4801fdce305b5b373122e4bad0e5a3d0811
+    pristine_git_object: 06201b704a46c79afa3e192db799b8e67cd17402
   docs/TransactionCreate.md:
     id: 66c310d46bd7
     last_write_checksum: sha1:f6d23ed574653a577cbc0004bd7a2337e5ead9c0
@@ -4841,8 +4841,8 @@ trackedFiles:
     pristine_git_object: e176bdc6e712633942afda5189209d52723fd2c5
   src/SDKConfiguration.php:
     id: 9d60ab0bec0b
-    last_write_checksum: sha1:11c99d518f80dcb4ec1d4c8e6b159e6b6c872468
-    pristine_git_object: 8cf857f726ad61700d41ec34842eb7ff03b96c15
+    last_write_checksum: sha1:640e7563b412345fd2e76663bbbd20244fe04285
+    pristine_git_object: 4609e85d721ed0eeb159797ee570cef1b2780d5b
   src/SEPABankPaymentMethodCreate.php:
     id: fe251daedf19
     last_write_checksum: sha1:0822d5d536788d0bf5b1be4fe4a17ee9316eb6a3
@@ -5029,8 +5029,8 @@ trackedFiles:
     pristine_git_object: cf6fd1ee94e03364e9ede38b6addef0725500153
   src/TransactionConnectionOptions.php:
     id: 5be61f414c4c
-    last_write_checksum: sha1:5dc8240b3d5aaf53c277076293d5b254541d6d3f
-    pristine_git_object: 83d26ae15c0cce1c4264076f1d6346db0c3df22e
+    last_write_checksum: sha1:3d56c74a1f24017602de2820c5e3fae65a33fad0
+    pristine_git_object: 49ab2456cd57a4e25bdb156bcc6c411789c79688
   src/TransactionCreate.php:
     id: 18627f38c6cb
     last_write_checksum: sha1:d60c33deb395397a62357ad5e990fac528f2c551
@@ -9784,9 +9784,7 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: |
-  ## Php SDK Changes:
-  * `sdk->merchant-accounts->networkTokenEnrollments->create()`: **Added**
+releaseNotes: "## Php SDK Changes:\n* `sdk->transactions->create()`: \n  *  `request.transactionCreate->connectionOptions->stripeBancontact` **Added**\n* `sdk->transactions->update()`: \n  *  `request.transactionUpdate->connectionOptions->stripeBancontact` **Added**\n* `sdk->payment-links->create()`: \n  *  `request.paymentLinkCreate->connectionOptions->stripeBancontact` **Added**\n"
 generatedFiles:
   - .gitattributes
   - USAGE.md
