@@ -80,17 +80,27 @@ class MastercardNetworkTokenEnrollmentCreate
     public string $scheme;
 
     /**
+     * Accept a registration that already exists with the card scheme, whoever registered it, instead of failing with `already_registered`. For Visa, the enrollment then succeeds straight away; for Mastercard, the existing program is updated with the details sent.
+     *
+     * @var ?bool $acceptExistingRegistration
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('accept_existing_registration')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $acceptExistingRegistration = null;
+
+    /**
      * @param  string  $scheme
      * @param  string  $legalName
      * @param  string  $displayName
      * @param  string  $websiteUrl
+     * @param  ?bool  $acceptExistingRegistration
      * @param  ?string  $programName
      * @param  ?string  $city
      * @param  ?string  $country
      * @param  ?string  $contactEmail
      * @phpstan-pure
      */
-    public function __construct(string $legalName, string $displayName, string $websiteUrl, ?string $programName = null, ?string $city = null, ?string $country = null, ?string $contactEmail = null, string $scheme = 'mastercard')
+    public function __construct(string $legalName, string $displayName, string $websiteUrl, ?string $programName = null, ?string $city = null, ?string $country = null, ?string $contactEmail = null, string $scheme = 'mastercard', ?bool $acceptExistingRegistration = false)
     {
         $this->legalName = $legalName;
         $this->displayName = $displayName;
@@ -100,5 +110,6 @@ class MastercardNetworkTokenEnrollmentCreate
         $this->country = $country;
         $this->contactEmail = $contactEmail;
         $this->scheme = $scheme;
+        $this->acceptExistingRegistration = $acceptExistingRegistration;
     }
 }
