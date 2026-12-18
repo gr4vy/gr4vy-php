@@ -51,6 +51,9 @@ jobs:
           speakeasy_api_key: ${{ secrets.SPEAKEASY_API_KEY }}
           mode: pr
           target: php
+          # Speakeasy's image can lag on PHP patches, which roave/security-advisories
+          # then rejects; CI installs and tests the SDK on patched PHP instead.
+          skip_compile: true
           force: ${{ github.event.inputs.force }}
           set_version: ${{ github.event.inputs.set_version }}
           enable_sdk_changelog: true
@@ -75,6 +78,7 @@ jobs:
           speakeasy_api_key: ${{ secrets.SPEAKEASY_API_KEY }}
           mode: pr
           target: php
+          skip_compile: true
           force: true
           set_version: ${{ github.event.inputs.set_version }}
           enable_sdk_changelog: true
