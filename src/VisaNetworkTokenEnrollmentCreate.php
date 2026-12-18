@@ -88,6 +88,15 @@ class VisaNetworkTokenEnrollmentCreate
     public string $scheme;
 
     /**
+     * Accept a registration that already exists with the card scheme, whoever registered it, instead of failing with `already_registered`. For Visa, the enrollment then succeeds straight away; for Mastercard, the existing program is updated with the details sent.
+     *
+     * @var ?bool $acceptExistingRegistration
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('accept_existing_registration')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $acceptExistingRegistration = null;
+
+    /**
      * @param  string  $scheme
      * @param  string  $legalName
      * @param  string  $websiteUrl
@@ -95,11 +104,12 @@ class VisaNetworkTokenEnrollmentCreate
      * @param  string  $country
      * @param  string  $contactEmail
      * @param  string  $paymentAppName
+     * @param  ?bool  $acceptExistingRegistration
      * @param  ?\Gr4vy\NetworkTokenEnrollmentBusinessIdentification  $businessIdentification
      * @param  ?\Gr4vy\NetworkTokenEnrollmentAcquirer  $acquirer
      * @phpstan-pure
      */
-    public function __construct(string $legalName, string $websiteUrl, string $city, string $country, string $contactEmail, string $paymentAppName, ?NetworkTokenEnrollmentBusinessIdentification $businessIdentification = null, ?NetworkTokenEnrollmentAcquirer $acquirer = null, string $scheme = 'visa')
+    public function __construct(string $legalName, string $websiteUrl, string $city, string $country, string $contactEmail, string $paymentAppName, ?NetworkTokenEnrollmentBusinessIdentification $businessIdentification = null, ?NetworkTokenEnrollmentAcquirer $acquirer = null, string $scheme = 'visa', ?bool $acceptExistingRegistration = false)
     {
         $this->legalName = $legalName;
         $this->websiteUrl = $websiteUrl;
@@ -110,5 +120,6 @@ class VisaNetworkTokenEnrollmentCreate
         $this->businessIdentification = $businessIdentification;
         $this->acquirer = $acquirer;
         $this->scheme = $scheme;
+        $this->acceptExistingRegistration = $acceptExistingRegistration;
     }
 }
